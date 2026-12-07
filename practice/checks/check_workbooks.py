@@ -96,7 +96,7 @@ console.log(JSON.stringify({assertions,files:Object.keys(files),scope:'Offline s
 def main():
     if len(sys.argv) != 2:
         raise SystemExit(__doc__)
-    paths = list(ROOT.glob('modules/03/lessons/18*/practice/*.xlsx')) + list(ROOT.glob('modules/05/lessons/29*/practice/*.xlsx'))
+    paths = list(ROOT.glob('modules/03/lessons/18*/practice/WeeklyOps_M3.xlsx')) + list(ROOT.glob('modules/05/lessons/29*/practice/*.xlsx'))
     assert len(paths) == 3
     data = {p.name: read(p) for p in paths}
     p = subprocess.run(['node', '-e', JS, str(Path(sys.argv[1]).resolve())], input=json.dumps(data), capture_output=True, text=True)

@@ -39,3 +39,5 @@ Verified course plan date: 2026-10-23
 Accuracy correction: B9/C9 and B12 now require numeric rate inputs so a zero-completion period is not coerced into a zero rate or a false gap. Blank output means not defined; retain true numeric zero rates. The copied C9 guard must refer to C7/C8. See the lesson workbook companion for mutation checks and input-quality limitations.
 
 Source-target correction: B8/C8 must guard the original Targets!B2 cell, not only the displayed KPI value. A direct reference converts a missing target to numeric zero. Blank, text and out-of-range targets now leave the target/gap undefined; numeric 0% remains a valid target. Enter 85% as 0.85, not 85.
+
+Route clarification: the guarded KPI recipe in this handout is an OPTIONAL extension, not the literal formulas requested in saved scene 04. To follow the demonstration use practice/narrated-route.md and the separate WeeklyOps_M3_narrated.xlsx companion in the course repository. It retains =Targets!$B$2, =B7-B8 and =B7-C7 on the valid populated sample. Do not overwrite or downgrade the optional guarded WeeklyOps_M3.xlsx. Both routes require input-quality review; neither authorizes release.

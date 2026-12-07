@@ -1,4 +1,9 @@
-# WeeklyOps milestone workbook
+# WeeklyOps milestone: choose the matching route
+
+- **Following the recorded demonstration?** Start with the [source-exact manual route](narrated-route.md) and its separately named workbook. Scene 04 uses simple target references and subtractions on the intact sample.
+- **Testing missing targets or undefined rates?** Use the optional guarded extension below. Its guard formulas are not narrated commands.
+
+## Optional guarded extension
 
 [Open WeeklyOps_M3.xlsx](WeeklyOps_M3.xlsx), a newly assembled workbook from the exact fictional lesson18 rows and tab map. It is not an export recovered from an operational system. Use a copy; no Microsoft account or Copilot is required for manual practice. An XLSX-compatible spreadsheet application is required to recalculate after edits.
 
@@ -12,9 +17,9 @@
 
 ## Safety correction to the text recipe
 
-The original B9=`B7-B8` and B12=`B7-C7` can coerce a blank undefined rate to zero. This companion instead requires both compared cells to be numeric; otherwise it returns blank. C9 has the same guard. The original source recipe is annotated to match this correction.
+The original B9=`B7-B8` and B12=`B7-C7` can coerce a blank undefined rate to zero. This companion instead requires both compared cells to be numeric; otherwise it returns blank. C9 has the same guard. The supplied worksheet handout carries the optional guarded recipe; use the narrated-route page for the original scene formulas.
 
-Challenge: change all five current Completed statuses to Pending. B5 becomes0, B7/B9/B12 should be blank (**not defined**, not0%,−85points or−80points). Restore the original statuses afterward. With no prior completions, C7/C9/B12 should likewise be blank. Clear the actual Targets!B2 source cell: B8/C8 and B9/C9 must become blank. Text targets and numeric targets outside 0–1 are also undefined; enter 85% as 0.85, not 85. A genuine numeric 0% target remains valid. In contrast, five completed orders genuinely marked No give an eligible rate0% and a valid target gap−85points.
+Challenge: change all five current Completed statuses to Pending and clear their OnTime flags. B5 becomes0, B7/B9/B12 should be blank (**not defined**, not0%,−85points or−80points). Restore the original statuses afterward. With no prior completions, C7/C9/B12 should likewise be blank. Clear the actual Targets!B2 source cell: B8/C8 and B9/C9 must become blank. Text targets and numeric targets outside 0–1 are also undefined; enter 85% as 0.85, not 85. A genuine numeric 0% target remains valid. In contrast, five completed orders genuinely marked No give an eligible rate0% and a valid target gap−85points.
 
 These guards only address undefined numeric comparisons. Check input schema, valid dates, unique IDs, allowed statuses, and Yes/No for every Completed row before using the workbook; a blank completed OnTime flag is unknown, not late. COUNTIFS does not validate or deduplicate imports. The supplied ValidationLog entries are **worked fictional tallies**, not receipts of a learner's actual checks. Make your own dated check record after inspecting the source rows.
 
