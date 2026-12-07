@@ -1,0 +1,8 @@
+ID,Classification,Register entry,Evidence reference,Evidence excerpt
+R01,Decision,"Run the pilot at the Central warehouse only and measure late dispatches against the 4:00 p.m. cutoff.",M01-M02,"M01 Priya: For the pilot, we'll use the Central warehouse only and measure late dispatches against the 4:00 p.m. cutoff. M02 Daniel: Agreed."
+R02,Agreed action,"Send the revised exception list to the shift leads.",M03,"M03 Priya: I will send the revised exception list to the shift leads by Thursday afternoon."
+R03,Proposed task,"Add a weekend tab to the dashboard if the pilot expands.",M04-M05,"M04 Morgan: We could add a weekend tab to the dashboard if the pilot expands. M05 Priya: That's worth considering, but let's not add it to this week's release."
+R04,Decision,"Do not add the weekend tab to this week's release.",M05,"M05 Priya: That's worth considering, but let's not add it to this week's release."
+R05,Open question,"Do carrier delays after collection belong in the dispatch performance measure?",M06-M07,"M06 Daniel: Do we know whether carrier delays after collection belong in our dispatch performance measure? M07 Priya: I don't have the policy answer. We need clarification before changing the measure."
+R06,Decision,"Keep the North warehouse out of the pilot for now.",M08-M10,"M08 Morgan: The North warehouse is also struggling. M09 Priya: Keep North out of the pilot for now. M10 Daniel: Agreed."
+R07,Agreed action,"Ask Finance to confirm the overtime cost code.",M11-M13,"M11 Priya: Please ask Finance to confirm the overtime cost code. M12 Morgan: I can do that. M13 Priya: Great."

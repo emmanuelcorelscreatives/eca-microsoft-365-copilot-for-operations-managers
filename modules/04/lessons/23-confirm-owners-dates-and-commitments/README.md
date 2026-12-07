@@ -17,3 +17,9 @@ Your action entries contain confirmed details or clearly marked gaps.
 ## Next lesson
 
 Next, bring the slides and action register together for the fourth milestone.
+
+## Offline practice
+
+[Independent North Hub template, two evidence states, and worked checks](practice/README.md)
+separate transcript-backed commitments from the reviewer's permitted calendar
+check. The lesson 22 packet is not an input to this exercise.

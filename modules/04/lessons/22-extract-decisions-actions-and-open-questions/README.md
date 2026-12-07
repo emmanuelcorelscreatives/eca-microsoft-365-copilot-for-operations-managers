@@ -20,3 +20,10 @@ Your register distinguishes commitments from proposals and questions.
 ## Next lesson
 
 Next, test whether the evidence actually establishes each owner and date.
+
+## Offline practice
+
+[Importable template and separate worked register](practice/README.md) reproduce
+the L22 teaching packet with a local evidence-reference check. Draft first, then
+use the solution to distinguish decisions, accepted work, conditional proposals,
+and unanswered questions. The checker does not certify meaning or tenant usage.

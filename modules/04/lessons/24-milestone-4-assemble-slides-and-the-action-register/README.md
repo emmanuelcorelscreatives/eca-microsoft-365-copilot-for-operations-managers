@@ -18,3 +18,10 @@ You have a checked briefing and a register that does not manufacture commitments
 ## Next lesson
 
 Next, reconcile these outputs with the summary and email across the whole pack.
+
+## Manual assembly companion
+
+[Five-position starter, separate worked outline, and three-row register](practice/README.md)
+provide editable CSV/manual setup when the named native template is absent.
+They do not claim to supply an approved PowerPoint design or to have executed
+Excel, PowerPoint, Copilot, permissions, or submission acceptance.
