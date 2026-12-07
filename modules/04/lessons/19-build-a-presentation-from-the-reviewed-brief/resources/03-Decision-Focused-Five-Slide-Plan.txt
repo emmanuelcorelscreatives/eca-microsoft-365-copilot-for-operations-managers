@@ -1,0 +1,50 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 19: Build a Presentation from the Reviewed Brief
+Resource: Decision-Focused Five-Slide Plan
+Purpose: Shows the accepted demonstration outline and maps each slide to its audience question and approved source.
+
+SLIDE 1
+Audience question: What happened?
+Title: Volume beat target, but service and backlog require attention
+Supporting points:
+- Reporting period: Week ending October 16, 2026
+- Volume finished above target while dispatch service missed target
+- Leadership focus: Recover dispatch performance without losing the throughput gain
+Source location: Reviewed narrative
+
+SLIDE 2
+Audience question: What evidence supports the headline?
+Title: Throughput exceeded target while service slipped
+Supporting points:
+- Eligible orders: 2,480 versus target 2,400; +3.3%
+- On-time dispatch: 94.2% versus target 95.0%; -0.8 percentage points
+- Closing backlog: 186 versus prior week 154; +20.8%
+Source location: Checked KPI table
+
+SLIDE 3
+Audience question: Where are the important exceptions?
+Title: East and West account for most late dispatches
+Supporting points:
+- East on-time dispatch: 92.6%
+- West on-time dispatch: 91.2%
+- East and West recorded 93 of 144 late dispatches; cause remains an open question
+Source location: Checked regional table and reviewed exception
+
+SLIDE 4
+Audience question: What response is confirmed?
+Title: Confirmed recovery actions focus on backlog and West capacity
+Supporting points:
+- Twice-daily East and West backlog reviews began October 19, 2026
+- Temporary West shift coverage was approved
+- [Pending meeting evidence review]
+Source location: Confirmed actions and unconfirmed meeting item
+
+SLIDE 5
+Audience question: What decision or support is needed?
+Title: Leadership decision: approve the West backup-carrier pilot
+Supporting points:
+- Requested pilot period: October 26–30, 2026
+- Proposed cost cap: $4,000
+- Procurement support requested if approved
+Source location: Reviewed decision request
+
+Verified course plan date: 2026-10-23

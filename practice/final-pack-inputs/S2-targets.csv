@@ -1,0 +1,3 @@
+metric,target,unit,period,source_status
+OrdersShipped,1200,orders,2026-10-12/2026-10-18,illustrative matching target from saved final lesson
+OnTimeDispatch,96.0,percent,2026-10-12/2026-10-18,illustrative matching target; aggregate comparison not independent source validation

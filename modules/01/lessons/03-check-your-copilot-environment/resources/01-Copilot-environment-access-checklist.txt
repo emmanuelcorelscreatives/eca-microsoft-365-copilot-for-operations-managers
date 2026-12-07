@@ -1,0 +1,19 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 3: Check Your Copilot Environment
+Resource: Copilot environment access checklist
+Purpose: Record account, task-level capabilities, relevant rules, and an approved route when a feature is unavailable.
+
+Make a private working copy. Date checked: ______  Organization or team: ______  Work or school account identifier (do not include a password): ______  Organization’s support contact: ______
+
+For each task, record: Application or service | Platform (web, Windows desktop, or Mac desktop) | Account type | App version if applicable | Copilot control actually seen | Specific task tested | Status: Available / Unavailable / Not confirmed | Observed restriction or dependency | Approved fallback | Confirmation owner.
+
+Create separate rows for: Copilot Chat opens; organizational search or work-data access; Word drafting; Word editing, if relevant; Excel task needed for reporting; PowerPoint presentation task; Outlook mailbox task; Teams app access; access to the particular Teams meeting evidence needed. Add rows for any other task your reporting plan requires. A task is Available only for the account, platform, and view you checked. Record a missing control as an observation, not proof of its cause.
+
+Rules check: Approved AI tool and account: ______  Permitted source categories for Copilot: ______  Sensitive-information or label restrictions: ______  Approved working-file storage: ______  File-sharing and recipient rules: ______  Meeting recording, transcription, and recap rules: ______  Policy location or confirmation owner for each rule: ______
+
+Fallback check: If a task is unavailable, name the ordinary Word, Excel, PowerPoint, Outlook, or Teams workflow you can use with authorized material. If the fallback or the underlying permission is unclear, write Not confirmed, identify who can decide, and do not move work material to a personal account or unapproved tool.
+
+Fictional example, not an account test result: PowerPoint | Web | Work account | Not applicable | Record the control actually seen | Presentation drafting | Unavailable in view tested | Cause not established | Build slides manually from reviewed material | Support team if Copilot is required.
+
+Microsoft’s work-account license guide explains the account labels and their meanings. ([support.microsoft.com](https://support.microsoft.com/en-us/microsoft-365-copilot/what-copilot-license-do-i-have?utm_source=openai)) Microsoft distinguishes standalone chat, in-app capabilities, and broader organizational grounding. ([learn.microsoft.com](https://learn.microsoft.com/copilot/overview?utm_source=openai)) Its requirements describe app-specific and mailbox dependencies; its Office guide shows where to find desktop versions. ([learn.microsoft.com](https://learn.microsoft.com/en-us/microsoft-365-copilot/microsoft-365-copilot-requirements?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai)) Its Teams guidance explains meeting recording and transcript access, while its security guidance explains why permissions and sensitivity protections matter. ([support.microsoft.com](https://support.microsoft.com/en-us/teams/meetings/customize-who-can-access-a-recording-or-transcript-in-microsoft-teams?utm_source=openai))
+
+Verified course plan date: 2026-10-23

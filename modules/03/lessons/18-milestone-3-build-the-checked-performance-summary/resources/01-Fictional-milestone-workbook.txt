@@ -1,0 +1,39 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 18: Milestone 3: Build the Checked Performance Summary
+Resource: Fictional milestone workbook
+Purpose: Complete small dataset and reproducible layout for the checked KPI worksheet, source index, and independent validation log.
+
+Create an Excel workbook named WeeklyOps_M3.xlsx with sheets Orders, Targets, SourceIndex, KPI, and ValidationLog. The data are fictional. On Orders, paste this tab-separated data into A1; the DATE formulas make the dates Excel date values. Format column B as a date. Convert A1:D13 to an Excel table with headers and set its table name to Orders.
+OrderID	OrderDate	StatusAtWeekEnd	OnTime
+101	=DATE(2026,10,5)	Completed	Yes
+102	=DATE(2026,10,6)	Completed	Yes
+103	=DATE(2026,10,7)	Completed	Yes
+104	=DATE(2026,10,8)	Completed	Yes
+105	=DATE(2026,10,9)	Completed	No
+106	=DATE(2026,10,10)	Pending	
+201	=DATE(2026,10,12)	Completed	Yes
+202	=DATE(2026,10,13)	Completed	No
+203	=DATE(2026,10,14)	Completed	Yes
+204	=DATE(2026,10,15)	Completed	Yes
+205	=DATE(2026,10,16)	Completed	No
+206	=DATE(2026,10,17)	Pending	
+Each row represents one received order. StatusAtWeekEnd and OnTime are the recorded outcomes at the end of that row's intake week: October 11 for rows 2–7 and October 18 for rows 8–13. Blank OnTime for Pending is intentional. This exercise's target population is completed orders in each intake-week cohort.
+Targets!A1:B2:
+Metric	Value
+OnTimeTarget	85%
+SourceIndex!A1:C4:
+SourceID	Range	Definition
+ORD-W1	Orders!A2:D7	Orders received October 5–11; outcomes at October 11 week end
+ORD-W2	Orders!A8:D13	Orders received October 12–18; outcomes at October 18 week end
+TGT-1	Targets!A2:B2	Illustrative target: on-time completed orders / completed orders
+KPI!A1:C12: Put Metric, Oct 12–18, 2026, Oct 5–11, 2026 in A1:C1. Put these metric names in A2:A12 in order: StartInclusive; EndExclusive; OrdersReceived; CompletedByWeekEnd; OnTimeCompleted; OnTimeRate; OnTimeTarget; TargetGap; PendingByWeekEnd; LateCompleted; PriorWeekRateChange. Enter B2 =DATE(2026,10,12), B3 =DATE(2026,10,19), C2 =DATE(2026,10,5), C3 =DATE(2026,10,12). In B4 enter =COUNTIFS(Orders[OrderDate],">="&B$2,Orders[OrderDate],"<"&B$3). In B5 enter =COUNTIFS(Orders[OrderDate],">="&B$2,Orders[OrderDate],"<"&B$3,Orders[StatusAtWeekEnd],"Completed"). In B6 enter =COUNTIFS(Orders[OrderDate],">="&B$2,Orders[OrderDate],"<"&B$3,Orders[StatusAtWeekEnd],"Completed",Orders[OnTime],"Yes"). In B7 enter =IFERROR(B6/B5,""). In B8 enter =Targets!$B$2. In B9 enter =IF(AND(ISNUMBER(B7),ISNUMBER(B8)),B7-B8,""). In B10 enter =COUNTIFS(Orders[OrderDate],">="&B$2,Orders[OrderDate],"<"&B$3,Orders[StatusAtWeekEnd],"Pending"). In B11 enter =COUNTIFS(Orders[OrderDate],">="&B$2,Orders[OrderDate],"<"&B$3,Orders[StatusAtWeekEnd],"Completed",Orders[OnTime],"No"). Copy B4:B11 to C4:C11 so the relative date boundaries refer to column C. In B12 enter =IF(AND(ISNUMBER(B7),ISNUMBER(C7)),B7-C7,""); leave C12 empty. Format B7:C9 and B12 as Percentage with zero decimals; describe differences in rates as percentage points in prose. Expected fictional results: current week B4:B11 = 6, 5, 3, 60%, 85%, -25%, 1, 2; prior week C4:C11 = 6, 5, 4, 80%, 85%, -5%, 1, 1; B12 = -20%. If Excel uses semicolons as formula argument separators in your locale, use its local formula separator.
+ValidationLog!A1:D7:
+Check	Independent evidence from source rows	Compare with	Result
+Current received and status	IDs 201–206: six received; 201–205 completed; 206 pending	KPI!B4=6; KPI!B5=5; KPI!B10=1	Match
+Current on time	Yes: 201,203,204; No: 202,205; 3/5=60%	KPI!B6=3; KPI!B7=60%; KPI!B11=2	Match
+Prior received and status	IDs 101–106: six received; 101–105 completed; 106 pending	KPI!C4=6; KPI!C5=5; KPI!C10=1	Match
+Prior on time	Yes: 101–104; No: 105; 4/5=80%	KPI!C6=4; KPI!C7=80%; KPI!C11=1	Match
+Target and gap	Targets!B2=85%; 60%-85%=-25 percentage points	KPI!B8=85%; KPI!B9=-25%	Match
+Period comparison	60%-80%=-20 percentage points	KPI!B12=-20%	Match
+
+Verified course plan date: 2026-10-23
+Accuracy correction: B9/C9 and B12 now require numeric rate inputs so a zero-completion period is not coerced into a zero rate or a false gap. Blank output means not defined; retain true numeric zero rates. The copied C9 guard must refer to C7/C8. See the lesson workbook companion for mutation checks and input-quality limitations.

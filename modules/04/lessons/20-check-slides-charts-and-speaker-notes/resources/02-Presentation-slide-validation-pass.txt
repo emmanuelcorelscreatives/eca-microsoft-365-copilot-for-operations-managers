@@ -1,0 +1,13 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 20: Check Slides, Charts and Speaker Notes
+Resource: Presentation slide validation pass
+Purpose: Apply the same source check to each draft slide.
+
+For each slide:
+1. Match every displayed figure, date, unit, and eligible population to the checked KPI worksheet.
+2. Check whether a change is labeled as percentage points or relative percent change; check target comparisons separately.
+3. Inspect editable chart data, categories, legend, data labels, axis units, and axis bounds. For a pasted chart picture, inspect its source and replace the picture after correction.
+4. Compare explanations and qualifications with the reviewed narrative; remove unsupported causes or conclusions.
+5. Open that slide’s Notes pane. Check every spoken count, explanation, owner, date, and commitment against the approved inputs; remove unsupported additions.
+6. Re-read the displayed slide and notes after edits to confirm they agree.
+
+Verified course plan date: 2026-10-23

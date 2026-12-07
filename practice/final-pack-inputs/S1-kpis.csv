@@ -1,0 +1,3 @@
+metric,actual,unit,period,source_status
+OrdersShipped,1248,orders,2026-10-12/2026-10-18,aggregate supplied by saved fictional final lesson
+OnTimeDispatch,94.2,percent,2026-10-12/2026-10-18,aggregate only; numerator denominator and eligibility records not supplied

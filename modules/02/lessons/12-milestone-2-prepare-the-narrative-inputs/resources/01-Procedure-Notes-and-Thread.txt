@@ -1,0 +1,17 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 12: Milestone 2: Prepare the Narrative Inputs
+Resource: Procedure Notes and Thread
+Purpose: Complete fictional source text to place in a Word practice document named Procedure Notes and Thread.docx.
+
+S1 — Approved procedure notes
+Purpose and scope: Prevent dispatch of orders with an address or quantity discrepancy found before shipment at the Cedarbridge Services distribution desk.
+Coordinator: When a discrepancy is found before dispatch, log it and place the order on hold before creating a shipping label. Check the approved order record. Do not change a customer address based on a customer email alone.
+Release: The duty supervisor must record approval to release in the hold register. Only after that recorded approval may the coordinator create a shipping label.
+Exceptions: If the discrepancy cannot be resolved from the approved order record, keep the hold and escalate to the duty supervisor. If the delivery cutoff is less than two hours away, escalate immediately; the hold remains in place. If the supervisor has not replied, keep the order on hold.
+
+S2 — Fictional email thread
+6 October 2026, 09:10 — Lena, operations coordinator: 'Order R-1047 has an address discrepancy, so I have held it before creating a label. The customer requested delivery by Thursday. Can someone confirm the address and next step?'
+6 October 2026, 10:05 — Priya, duty supervisor: 'Keep R-1047 on hold. I will check the approved order record this afternoon. Do not change the delivery address from the customer email.'
+6 October 2026, 11:15 — Omar, account liaison: 'Could we call the customer today? Thursday is their preferred date. I can try to get an updated address.'
+7 October 2026, 08:30 — Priya, duty supervisor: 'The approved record still has the original address. Leave the hold in place. Please ask the account liaison for a verified update through the normal order process. I have not approved release.'
+
+Verified course plan date: 2026-10-23

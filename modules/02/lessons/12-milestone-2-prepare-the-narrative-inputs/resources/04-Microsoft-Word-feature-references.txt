@@ -1,0 +1,7 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 12: Milestone 2: Prepare the Narrative Inputs
+Resource: Microsoft Word feature references
+Purpose: Primary-source grounding for the demonstrated Copilot-in-Word actions.
+
+Microsoft Support documents opening Copilot from a Word document and using its chat pane to ask questions about that document; responses can show references to passages for checking. ([support.microsoft.com](https://support.microsoft.com/en-us/word/copilot/chat-with-copilot-about-your-word-document?utm_source=openai)) Microsoft Support also directs users to review and verify Copilot-generated content before keeping or sharing it. ([support.microsoft.com](https://support.microsoft.com/en-us/word/copilot/draft-and-add-content-with-copilot-in-word?utm_source=openai)) Access to Copilot features depends on an eligible subscription and organizational settings. ([support.microsoft.com](https://support.microsoft.com/en-us/word/welcome-to-copilot-in-word.?utm_source=openai))
+
+Verified course plan date: 2026-10-23

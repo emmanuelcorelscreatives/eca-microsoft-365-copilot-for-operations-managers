@@ -1,0 +1,74 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 29: Final Project: Produce the Weekly Operations Pack
+Resource: Weekly Operations Pack Manifest
+Purpose: Defines the required final-project contents and provides a compact submission check.
+
+PROJECT FOLDER
+Weekly Operations Pack - [week-ending date]
+
+SOURCE FOLDER
+☐ Approved operational data
+☐ Approved targets
+☐ Approved correspondence or meeting evidence
+☐ Approved exception records
+☐ Source inventory with stable IDs
+
+DELIVERABLE 1 — WORD PERFORMANCE SUMMARY
+Filename: 01_Weekly_Performance_Summary.docx
+☐ One to two pages
+☐ Reporting period and cutoff
+☐ Source-backed KPI table
+☐ Fair and correctly labelled comparisons
+☐ Exceptions and operational effect
+☐ Confirmed decisions
+☐ Open questions and required confirmations
+☐ Source references
+
+DELIVERABLE 2 — FIVE-SLIDE BRIEFING
+Filename: 02_Weekly_Briefing.pptx
+☐ Slide 1: Week at a glance
+☐ Slide 2: KPI performance
+☐ Slide 3: Exceptions and risks
+☐ Slide 4: Decisions and actions
+☐ Slide 5: Requests and next steps
+☐ Figures and labels agree with Word
+☐ Speaker notes contain source references
+☐ No new unsupported claim
+
+DELIVERABLE 3 — STRUCTURED ACTION REGISTER
+Filename: 03_Action_Register.xlsx
+☐ Decisions separated from actions
+☐ Agreed actions separated from proposed tasks
+☐ Open questions recorded
+☐ Evidence reference for every entry
+☐ Supported owners and dates recorded
+☐ Unsupported owners and dates marked Confirm
+☐ Validation Log sheet completed
+☐ Weekly Checklist sheet completed
+☐ Scorecard sheet completed
+
+DELIVERABLE 4 — UNSENT FOLLOW-UP EMAIL
+Location: Outlook Drafts
+Suggested subject: Weekly operations pack — confirmation required before release
+☐ Verified facts only
+☐ Explicit confirmation requests
+☐ No invented promise or deadline
+☐ Intended recipient checked
+☐ Attachments or links checked
+☐ Message remains unsent pending authorization
+
+FINAL RELEASE GATES
+☐ One reporting period across the pack
+☐ One cutoff across the pack
+☐ KPI values and units agree
+☐ Percentage and percentage-point labels are correct
+☐ Confirmed decisions agree
+☐ Action classifications agree
+☐ Open questions agree
+☐ Confidentiality settings checked
+☐ Access checked
+☐ Material numerical errors corrected
+☐ Invented commitments removed or relabelled
+☐ Inappropriate disclosure removed
+☐ Pack remains unpublished until authorized
+
+Verified course plan date: 2026-10-23

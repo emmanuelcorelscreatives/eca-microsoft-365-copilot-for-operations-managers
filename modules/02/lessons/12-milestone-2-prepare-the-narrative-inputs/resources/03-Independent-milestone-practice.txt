@@ -1,0 +1,13 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 12: Milestone 2: Prepare the Narrative Inputs
+Resource: Independent milestone practice
+Purpose: A 50-minute route for producing and submitting the three narrative inputs from an authorized practice source set.
+
+Allow 50 minutes outside the video.
+1. Read the approved procedure notes and thread. Mark source section, sender, and message date. (10 minutes)
+2. Produce a short procedure excerpt. Check action order, exceptions, escalation, and recorded approval against the notes. (12 minutes)
+3. Summarize the thread under Requests, Decisions, Changed commitments, and Unresolved dependencies. Check every asserted action and date against a message. (12 minutes)
+4. Compare your draft with the sources. Log material corrections with the original claim, replacement or disposition, and exact source reference. (10 minutes)
+5. Read all three pieces together. Route any open release question to the duty supervisor and any missing verified address update through the account liaison; label both Needs confirmation. Submit the reviewed excerpt, summary, and correction log. (6 minutes)
+Manual route: If Copilot is unavailable, use the same headings and source-by-source comparison directly in Word. Do not replace a source check with an assumption.
+
+Verified course plan date: 2026-10-23

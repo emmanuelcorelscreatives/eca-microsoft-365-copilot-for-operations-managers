@@ -1,0 +1,41 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 9: Summarize an Email Thread Accurately
+Resource: Fictional dispatch thread and model correspondence summary
+Purpose: Provides the exact five-message practice thread, a reusable four-part summary, and the facts to check while reviewing it.
+
+FICTIONAL PRACTICE THREAD
+Subject: Friday dispatch exceptions for weekly pack
+
+October 12, 2026, 9:10 AM — Priya Shah to Jonah Reed
+Please send me a checked list of orders at risk of missing the October 16 dispatch, with the reason for each exception, by October 15 at 4:00 p.m. I need it for Friday’s weekly pack.
+
+October 12, 2026, 10:00 AM — Jonah Reed to Priya Shah
+I’ll send the checked list by October 15 at 4:00 p.m.
+
+October 14, 2026, 2:30 PM — Jonah Reed to Priya Shah
+The carrier scan feed is delayed. I’ll send a provisional list by October 15 at 4:00 p.m. A checked list could be ready October 16 at 11:00 a.m. if the feed arrives by 9:00 a.m.
+
+October 14, 2026, 3:10 PM — Priya Shah to Jonah Reed
+For Friday’s pack, use the provisional list and label it provisional. Do not publish a checked count until the carrier scan feed has been checked.
+
+October 16, 2026, 9:20 AM — Jonah Reed to Priya Shah
+I sent the provisional list yesterday at 3:45 p.m. The carrier scan feed is still missing. I can’t confirm when the checked list will be ready. I’ll update you at noon.
+
+MODEL CORRESPONDENCE SUMMARY
+Dispatch correspondence summary — October 16, 2026, 9:20 a.m. cutoff
+
+Request
+On October 12, Priya requested a checked list of orders at risk of missing the October 16 dispatch, with reasons, by October 15 at 4:00 p.m. for the weekly pack.
+
+Decision
+On October 14, Priya instructed the team to use a clearly labeled provisional list for Friday’s pack and not publish a checked count until the carrier scan feed has been checked.
+
+Changed commitments
+Jonah initially committed to a checked list by October 15 at 4:00 p.m. On October 14, he committed instead to a provisional list by that time and described an October 16, 11:00 a.m. checked list as conditional on receiving the carrier feed by 9:00 a.m. In his October 16, 9:20 a.m. message, Jonah reported sending the provisional list on October 15 at 3:45 p.m.; with the feed still missing, he gave no confirmed time for the checked list and promised an update at noon.
+
+Unresolved dependency
+The carrier scan feed is still missing as of Jonah’s October 16, 9:20 a.m. message. The checked list has no confirmed delivery time.
+
+REVIEW AGAINST THE THREAD
+Keep the original request distinct from the provisional-list decision. Preserve the condition attached to the earlier 11:00 a.m. possibility. Attribute the reported sending of the provisional list to Jonah. Treat noon as an update time, not a checked-list delivery time. Keep the 9:20 a.m. cutoff visible.
+
+Verified course plan date: 2026-10-23

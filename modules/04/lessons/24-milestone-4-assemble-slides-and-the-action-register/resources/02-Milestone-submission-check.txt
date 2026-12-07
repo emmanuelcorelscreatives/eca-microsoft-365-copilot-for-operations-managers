@@ -1,0 +1,9 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 24: Milestone 4: Assemble Slides and the Action Register
+Resource: Milestone submission check
+Purpose: Guide the 55-minute independent assembly and final comparison of the two milestone outputs.
+
+Briefing: exactly five slides in the supplied template; reporting week shown; 184 of 200, 92%, 95%, and three percentage points below target agree with Weekly!B3:B7; six is identified as part of 16 late orders; backlog is 12; source references are retained on slides or in notes; no unapproved cause or forecast is added.
+Register: one row per follow-up; columns are Action ID, Task, Reference, Status, Owner, Due date; every row points to a specific meeting-note statement; A-01 and A-02 retain their evidenced owners and dates; A-03 remains proposed with owner and due date marked To confirm.
+Compare the outputs: slide five and the register agree on both confirmed commitments and the open confirmation. Save the briefing and register as separate files.
+
+Verified course plan date: 2026-10-23

@@ -1,0 +1,23 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 14: Ask Specific Analytical Questions
+Resource: Fictional operations practice workbook data
+Purpose: Provide reproducible, fictional input rows for the two Excel tables used in the demonstration; these are inputs, not calculated findings.
+
+Create an Excel table named OperationsOrders on a sheet named Orders. The StatusAtCutoff values represent the snapshot at 2026-10-19 00:00. Dates are date-only values; empty cells below are genuinely blank.
+OrderID,StatusAtCutoff,CompletedDate,PromisedDate
+O101,Completed,2026-10-12,2026-10-12
+O102,Completed,2026-10-14,2026-10-13
+O103,Completed,2026-10-18,
+O104,Completed,,2026-10-16
+O105,Completed,2026-10-11,2026-10-12
+O106,Open,,2026-10-15
+O107,Open,,2026-10-19
+O108,Open,,
+O109,Cancelled,,2026-10-10
+
+Create a separate Excel table named ApprovedTargets on a sheet named Targets. The rows below are approved targets within this fictional practice example. Format the OnTimeRate target value as a percentage in Excel.
+Metric,Period,Population,TargetValue,Unit,Direction
+CompletedOrders,2026-10-12 through 2026-10-18,Completed orders with CompletedDate in period,4,orders,at least
+OnTimeRate,2026-10-12 through 2026-10-18,Weekly completed orders with valid CompletedDate and PromisedDate,0.85,percent,at least
+OpenBacklog,2026-10-19 00:00,Orders with StatusAtCutoff Open,2,orders,at most
+
+Verified course plan date: 2026-10-23

@@ -1,0 +1,40 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 6: Milestone 1: Build the Weekly Task Brief
+Resource: Northstar_Weekly_Task_Brief_2026-10-12.txt
+Purpose: Manually completed model for the three milestone items, including a reusable instruction and an independent-practice route.
+
+NORTHSTAR OPERATIONS — WEEKLY TASK BRIEF
+Manually completed example; not Copilot output.
+
+1. Reporting brief
+Team: Northstar Operations (fictional)
+Reporting week: Monday, October 12–Sunday, October 18, 2026, inclusive
+Information cutoff: Monday, October 19, 2026, 9:00 a.m. team local time
+Readers: Operations manager; service lead
+Intended eventual output: One-page weekly summary with a short status section, a source-referenced exceptions section, and questions requiring confirmation
+Approved sources at cutoff: S-01 Orders export v2; S-02 Targets sheet v1.1; S-03 Approved operations notes v1.2; S-04 Email export v1
+Missing approved input: S-05 Exception log v3 was not delivered by the cutoff. The exceptions it would contain are unknown.
+Excluded input: S-06 Meeting transcript v1 is not approved for this brief.
+Boundaries: Do not infer numerical results, exception details, causes, owners, deadlines, or approvals. Mark a needed but unsupported detail for confirmation. This document defines the assignment; it is not the weekly summary.
+
+2. Source inventory
+ID | Source | Version | Purpose | Availability | Permitted use
+S-01 | Orders export | v2 | Order activity | Available at cutoff | Approved for this brief; check underlying records before reporting
+S-02 | Targets sheet | v1.1 | Applicable targets | Available at cutoff | Approved for this brief; check underlying records before reporting
+S-03 | Approved operations notes | v1.2 | Operational context | Available at cutoff | Approved for this brief; check underlying notes before reporting
+S-04 | Email export | v1 | Requests and stated decisions | Available at cutoff | Approved for this brief; check underlying messages before reporting
+S-05 | Exception log | v3 | Recorded exceptions | Missing at cutoff | Approved in principle, but no contents available to use; request the input
+S-06 | Meeting transcript | v1 | Meeting record | Available at cutoff | Not approved for this brief; exclude
+Open input question: Which exceptions were recorded for October 12–18, 2026? Obtain and check S-05 before answering.
+
+3. Reusable weekly-summary instruction
+Prepare a one-page weekly operations summary for [READERS] covering [REPORTING WEEK], using information available by [INFORMATION CUTOFF]. Use only [APPROVED SOURCE IDS AND VERSIONS] for this run. Include a short status section, a source-referenced exceptions section, and a separate list of questions requiring confirmation. Give an available source identifier and version alongside each factual claim, and distinguish what a source states from an interpretation. Treat [MISSING INPUTS] as missing: identify the resulting gap without guessing its contents. Do not use sources outside the approved list or infer numerical results, exception details, causes, owners, deadlines, or approvals. If an approved source does not support a requested detail, label the detail as needing confirmation rather than filling it in.
+Before each reuse: Replace every bracketed field; recheck the reporting-week dates, information cutoff, reader names, source versions, missing-input status, and permitted-use decisions against that week’s definition and index.
+
+Independent practice — 35 minutes outside the video
+10 minutes: Read the reporting-period definition and source index; distinguish reporting week from information cutoff.
+10 minutes: Write the reporting brief, including readers, intended format, exact approved versions, and non-inference boundaries.
+10 minutes: Complete one inventory row per indexed source and write the reusable instruction. Mark S-05 missing and S-06 excluded.
+5 minutes: Compare the brief, inventory, and instruction. Correct any disagreement in dates, readers, format, versions, missing inputs, or source permissions.
+Manual completion route: Create the three sections directly in Word from the two packet files. The finished example above is a reference for checking your work, not a generated response.
+
+Verified course plan date: 2026-10-23

@@ -1,0 +1,15 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 29: Final Project: Produce the Weekly Operations Pack
+Resource: Microsoft 365 Interface References
+Purpose: Provides official Microsoft product help for the controls used in the demonstration.
+
+Microsoft documents the slash reference menu for selecting files and other work content in Copilot Chat, as well as reviewing the sources used in a response. ([support.microsoft.com](https://support.microsoft.com/en-us/microsoft-365-copilot/control-review-sources-copilot-chat?utm_source=openai))
+
+Microsoft documents saving an Outlook message as a draft and returning to it through the Drafts folder. ([support.microsoft.com](https://support.microsoft.com/en-us/outlook/mail/save-an-outlook-message-as-a-eml-file-a-pdf-file-or-as-a-draft?utm_source=openai))
+
+Microsoft documents the OneDrive Manage access panel for reviewing people, groups and links that can access a file or folder. ([support.microsoft.com](https://support.microsoft.com/en-us/onedrive/see-files-you-shared-in-onedrive?utm_source=openai))
+
+Microsoft documents the Sensitivity control in Word, Excel, PowerPoint and Outlook, with the available labels determined by the organization. ([support.microsoft.com](https://support.microsoft.com/en-us/office/apply-sensitivity-labels-to-your-files-and-email-in-office-2f96e7cd-d5a4-403b-8bd7-4cc636bae0f9?utm_source=openai))
+
+Microsoft advises reviewing and verifying Copilot-generated content in Word and Excel before sharing or relying on it. ([support.microsoft.com](https://support.microsoft.com/en-us/word/copilot/draft-and-add-content-with-copilot-in-word?utm_source=openai))
+
+Verified course plan date: 2026-10-23

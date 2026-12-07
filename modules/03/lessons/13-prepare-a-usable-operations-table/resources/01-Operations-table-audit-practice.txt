@@ -1,0 +1,33 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 13: Prepare a Usable Operations Table
+Resource: Operations table audit practice
+Purpose: Paste-ready fictional order and target tables, plus an issue log for repeating the lesson’s checks.
+
+Create three Excel sheets named Orders, ApprovedTargets, and AuditLog. Paste each tab-separated block into cell A1 of its named sheet. Keep the original Orders values unchanged during the audit. The dates and records below are fictional practice data.
+
+Orders
+OrderID	Region	ReceivedDate	PromisedDate	CompletedDate	Status	ReportingCutoff
+ORD-101	East	2026-10-12	2026-10-15	2026-10-15	Completed	2026-10-18
+ORD-102	West	2026-10-13	2026-10-16		Open	2026-10-18
+ORD-103	East	2026-10-14	2026-10-18	2026-10-19	Completed	2026-10-18
+ORD-104	West	2026-10-15	2026-10-17		Open	2026-10-18
+ORD-104	West	2026-10-15	2026-10-17	2026-10-17	Completed	2026-10-18
+ORD-105	East	2026-10-32	2026-10-18		Open	2026-10-18
+ORD-106	West	2026-10-05	2026-10-14	2026-10-14	Completed	2026-10-18
+ORD-107		2026-10-18			Open	2026-10-18
+ORD-108	East	2026-10-18	2026-10-19		Open	2026-10-18
+
+ApprovedTargets
+WeekStart	WeekEnd	Region	TargetOrders	ApprovalStatus
+2026-10-12	2026-10-18	East	12	Approved
+2026-10-12	2026-10-18	West	10	Approved
+
+AuditLog: paste the header, then enter or paste the practice observations below. ‘Source owner’ is a confirmation role, not a claim that a correction has been made.
+OrderID	OrdersRow	Field	ObservedValue	Question	ConfirmWith	State
+ORD-104	5 and 6	OrderID; Status	Open and Completed	Which row represents the approved cutoff snapshot?	Source owner	Open
+ORD-105	7	ReceivedDate	2026-10-32	What is the corrected received date in the source?	Source owner	Open
+ORD-107	9	Region; PromisedDate	blank; blank	Are these required values available in the source?	Source owner	Open
+ORD-103	4	CompletedDate; ReportingCutoff	2026-10-19; 2026-10-18	Was this row updated after the cutoff, and what does Status represent?	Source owner	Open
+
+Coverage note: ORD-106 has ReceivedDate 2026-10-05, before the practice reporting week of 2026-10-12 through 2026-10-18. Confirm the export’s intended coverage and the eventual report population before treating this as an exception or excluding the row. ORD-108 has a PromisedDate after the week; retain and review it under the same population definition.
+
+Verified course plan date: 2026-10-23

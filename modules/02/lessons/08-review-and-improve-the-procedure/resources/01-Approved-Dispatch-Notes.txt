@@ -1,0 +1,66 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 8: Review and Improve the Procedure
+Resource: Approved Dispatch Notes
+Purpose: Provides the governing source for the procedure review demonstration.
+
+APPROVED DISPATCH NOTES
+Revision: 2
+Status: Approved source notes
+
+PURPOSE
+Provide a controlled process for releasing confirmed customer orders to the warehouse for weekday dispatch.
+
+SCOPE
+Orders recorded in OrderFlow and received by 2:00 p.m. qualify for same-day processing. Orders received after 2:00 p.m. move to the next processing day unless the approved Priority process applies.
+
+ROLES
+Dispatch Coordinator
+- Exports the Ready to Dispatch list.
+- Checks order eligibility, allocated stock and delivery-address completeness.
+- Prepares the batch and requests approval when required.
+- Releases an approved batch to the Warehouse Queue.
+
+Dispatch Supervisor
+- Reviews orders above $5,000 and orders containing a manual address override.
+- Records the approval decision in the Dispatch Approval Register.
+- Receives notification of orders carrying the Priority flag.
+
+Operations Systems Lead
+- Receives and manages escalations when OrderFlow is unavailable.
+
+Customer Service Lead
+- Receives escalations for missing delivery information or unresolved order details.
+
+REQUIRED SEQUENCE
+1. Export the Ready to Dispatch list from OrderFlow.
+2. Remove cancelled orders and orders with a payment hold.
+3. Confirm that stock is allocated and the delivery address is complete.
+4. Submit any order above $5,000 or containing a manual address override to the Dispatch Supervisor.
+5. Confirm that the supervisor's decision is recorded in the Dispatch Approval Register.
+6. Set the eligible batch status to Approved.
+7. Release the batch to the Warehouse Queue.
+
+PRIORITY ORDERS
+For an order carrying the Priority flag in OrderFlow, notify the Dispatch Supervisor in Teams before release.
+
+EXCEPTIONS
+- Do not release an order with missing stock allocation or an incomplete address. Place the order on hold and escalate it to the Customer Service Lead.
+- If OrderFlow is unavailable, do not release orders offline. Record the affected order IDs and reason in the Dispatch Exception Log. Notify the Operations Systems Lead and Dispatch Supervisor. Resume processing after OrderFlow is restored.
+
+APPROVAL CONTROL
+The Approved status may be applied only after every required supervisor decision has been recorded in the Dispatch Approval Register.
+
+Verified course plan date: 2026-10-23
+
+TEACHING CLARIFICATION — recorded outcome is not automatically approval
+The saved wording above requires a recorded supervisor decision but does not
+explicitly distinguish approval from rejection. Do not infer permission to
+release merely because a register entry exists. For an order requiring approval
+(above $5,000 or a manual address override), verify an explicit approval from
+the Dispatch Supervisor for that same order/current version before applying
+Approved or releasing it. A rejection, pending request, missing record, wrong
+order/version, or decision by an unauthorized role does not authorize release.
+Keep it on hold and seek the supervisor's clarification. A Priority notification
+does not replace required approval or remove payment, stock or address checks.
+This is a course safety clarification, not evidence of a new operational approval
+or an amendment authorized by any real procedure owner. The document itself
+remains a teaching draft for human review.

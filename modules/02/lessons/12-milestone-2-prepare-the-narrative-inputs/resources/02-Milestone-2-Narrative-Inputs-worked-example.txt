@@ -1,0 +1,32 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 12: Milestone 2: Prepare the Narrative Inputs
+Resource: Milestone 2 Narrative Inputs — worked example
+Purpose: Complete worked document showing an intentionally flawed working draft, reviewed submission, correction log, and final check.
+
+Working draft for review
+Update the address from the customer email. Release the order after correcting the address. Omar will call the customer today. Thursday delivery is confirmed. Priya completed her record check on the afternoon of 6 October.
+
+Reviewed procedure excerpt
+When an address or quantity discrepancy is found before dispatch, the operations coordinator logs the discrepancy and places the order on hold before creating a shipping label. The coordinator checks the approved order record and does not change a customer address based on a customer email alone. If the discrepancy cannot be resolved from the approved order record, the coordinator keeps the hold and escalates to the duty supervisor. The duty supervisor records any approval to release in the hold register; only after that approval may the coordinator create a shipping label. If the delivery cutoff is less than two hours away, escalate immediately and maintain the hold. If the supervisor has not replied, the order remains on hold. [S1]
+
+Correspondence summary
+Requests: On 6 October, Lena asked for confirmation of the address and next step. On 7 October, Priya asked for a verified update through the normal order process. [S2: Lena, 6 October 09:10; Priya, 7 October 08:30]
+Decisions: Priya directed that R-1047 remain on hold, prohibited changing the address from the customer email, and stated that she had not approved release. [S2: Priya, 6 October 10:05; 7 October 08:30]
+Changed commitments: No changed delivery or shipping commitment is confirmed in the thread. Priya planned to check the approved record; Omar suggested a call and offered to try to obtain an update. Neither message commits the team to Thursday delivery. [S2: Priya, 6 October 10:05; Omar, 6 October 11:15]
+Unresolved dependencies: A verified address update through the normal order process is still needed. Release remains dependent on the duty supervisor recording approval in the hold register. No shipping or delivery date is confirmed. [S1; S2: Priya, 7 October 08:30]
+
+Correction log
+ID | Working-draft claim | Reviewed wording or disposition | Evidence
+C01 | Update the address from the customer email. | Do not change the address based on a customer email alone; check the approved order record. | S1; S2: Priya, 6 October 10:05
+C02 | Release the order after correcting the address. | The duty supervisor must record release approval in the hold register before label creation. | S1; S2: Priya, 7 October 08:30
+C03 | Omar will call the customer today. | Omar suggested a call and offered to try to get an updated address; no assigned call is confirmed. | S2: Omar, 6 October 11:15
+C04 | Thursday delivery is confirmed. | Thursday was requested or preferred; no delivery commitment is stated. | S2: Lena, 6 October 09:10; Omar, 6 October 11:15
+C05 | Priya completed her record check on the afternoon of 6 October. | Priya planned an afternoon check on 6 October. Her 7 October message says the approved record still had the original address; the precise time of the check is not stated. | S2: Priya, 6 October 10:05; 7 October 08:30
+
+Submission check
+[ ] Reviewed procedure excerpt preserves sequence, release approval, and exceptions.
+[ ] Correspondence summary separates requests, decisions, changed commitments, and unresolved dependencies.
+[ ] Material changes appear in the correction log with S1 or S2 references.
+[ ] Unresolved release decision: Needs confirmation from the duty supervisor.
+[ ] Unresolved verified address update: Needs confirmation through the account liaison and normal order process.
+
+Verified course plan date: 2026-10-23

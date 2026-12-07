@@ -1,0 +1,116 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 8: Review and Improve the Procedure
+Resource: Procedure Review Worksheet
+Purpose: Supports a repeatable line-by-line review for sequencing, approval, ambiguity and feasibility issues.
+
+PROCEDURE REVIEW WORKSHEET
+
+Use one row for each line that requires a decision or correction.
+
+COLUMNS
+1. Section and line
+2. Exact draft wording
+3. Governing approved note
+4. Issue type
+5. Operational risk
+6. Precise correction
+7. Review status
+8. Approval owner or confirmation owner
+
+ALLOWED ISSUE TYPES
+- Sequencing
+- Approval
+- Ambiguity
+- Feasibility
+- Possible version mismatch
+
+REVIEW QUESTIONS
+SEQUENCING
+- Are all checks and prerequisites completed before the controlled action?
+- Does a later step contain information needed by an earlier step?
+- Does the exception path rejoin the main process at a clear point?
+
+APPROVAL
+- Is the decision owner named?
+- Does the named role have approval authority in the approved notes?
+- Is the decision recorded before an Approved status or release action?
+- Is a tracked edit being confused with operational approval?
+
+AMBIGUITY
+- Is the trigger observable and specific?
+- Is the responsible role named?
+- Are the action, timing, system and communication channel clear?
+- Could two competent people follow the line differently?
+
+FEASIBILITY
+- Can the role perform the action with the available system and access?
+- Does the exception still work when the normal tool is unavailable?
+- Does the role have the authority required by the instruction?
+- Is the escalation destination named?
+
+COMPLETED EXAMPLE
+
+Row 1
+Section and line: Procedure Steps, steps 1 and 2
+Draft wording: Release orders, then check payment holds, allocated stock and addresses.
+Governing approved note: Eligibility checks must occur before release.
+Issue type: Sequencing
+Operational risk: An ineligible or incomplete order could reach fulfillment.
+Precise correction: Move all eligibility checks before approval and release.
+Review status: Corrected from approved notes
+Approval owner or confirmation owner: Dispatch Supervisor
+
+Row 2
+Section and line: Roles
+Draft wording: The Dispatch Coordinator prepares and approves each batch.
+Governing approved note: The Dispatch Supervisor approves orders above $5,000 and manual address overrides.
+Issue type: Approval
+Operational risk: The procedure assigns approval to a role without that authority.
+Precise correction: The coordinator prepares and submits the batch; the supervisor records the required approval.
+Review status: Corrected from approved notes
+Approval owner or confirmation owner: Dispatch Supervisor
+
+Row 3
+Section and line: Procedure step 4
+Draft wording: Handle urgent orders quickly and tell the relevant person.
+Governing approved note: Priority flag, Dispatch Supervisor, Teams and before release are specified.
+Issue type: Ambiguity
+Operational risk: Different coordinators could use different triggers, timing and recipients.
+Precise correction: For an order carrying the Priority flag in OrderFlow, notify the Dispatch Supervisor in Teams before release.
+Review status: Corrected from approved notes
+Approval owner or confirmation owner: Dispatch Supervisor
+
+Row 4
+Section and line: Exceptions
+Draft wording: If OrderFlow is unavailable, release orders offline and update the system later.
+Governing approved note: Offline release is prohibited; affected IDs must be logged and the outage escalated.
+Issue type: Feasibility
+Operational risk: Required checks, records and controls are unavailable during the outage.
+Precise correction: Do not release offline; log affected IDs, notify the named roles and resume after restoration.
+Review status: Corrected from approved notes
+Approval owner or confirmation owner: Operations Systems Lead
+
+Row 5
+Section and line: Scope
+Draft wording: Orders received by 3:00 p.m. qualify for same-day processing.
+Governing approved note: Current cutoff is 2:00 p.m.
+Issue type: Possible version mismatch
+Operational risk: Orders received after the approved cutoff could be processed incorrectly.
+Precise correction: Replace 3:00 p.m. with 2:00 p.m.
+Review status: Corrected from current approved notes
+Approval owner or confirmation owner: Dispatch Supervisor
+
+Verified course plan date: 2026-10-23
+
+TEACHING CLARIFICATION — recorded outcome is not automatically approval
+The saved wording above requires a recorded supervisor decision but does not
+explicitly distinguish approval from rejection. Do not infer permission to
+release merely because a register entry exists. For an order requiring approval
+(above $5,000 or a manual address override), verify an explicit approval from
+the Dispatch Supervisor for that same order/current version before applying
+Approved or releasing it. A rejection, pending request, missing record, wrong
+order/version, or decision by an unauthorized role does not authorize release.
+Keep it on hold and seek the supervisor's clarification. A Priority notification
+does not replace required approval or remove payment, stock or address checks.
+This is a course safety clarification, not evidence of a new operational approval
+or an amendment authorized by any real procedure owner. The document itself
+remains a teaching draft for human review.

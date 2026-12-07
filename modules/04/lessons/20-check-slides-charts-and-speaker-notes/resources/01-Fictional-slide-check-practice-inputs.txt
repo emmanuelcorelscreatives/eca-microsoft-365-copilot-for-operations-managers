@@ -1,0 +1,11 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 20: Check Slides, Charts and Speaker Notes
+Resource: Fictional slide-check practice inputs
+Purpose: Reproduce the lesson’s example and distinguish approved figures from draft-slide errors.
+
+Practice example — fictional operations team.
+Checked KPI worksheet: Oct 5–11, 2026: 100 eligible shipped orders; 88 on time; 12 late; on-time rate 88%; target 92%. Oct 12–18, 2026: 120 eligible shipped orders; 108 on time; 12 late; on-time rate 90%; target 92%.
+Reviewed narrative: On-time delivery improved from 88% to 90% and remained below the 92% target. The cause of the change is not established.
+Draft slide to inspect: headline, “93% on time; up 5%; target met”; chart categories Oct 5–11 and Oct 12–18 with values 88% and 93%; column-chart vertical axis 85%–95%; notes, “A carrier switch drove the improvement. All late orders will be cleared by Friday.”
+Checked correction: later-week plotted rate and headline 90%; prior-week rate 88%; improvement 2 percentage points; gap to target 2 percentage points; column-chart axis 0%–100%; notes use the approved counts and state that the cause is not established.
+
+Verified course plan date: 2026-10-23

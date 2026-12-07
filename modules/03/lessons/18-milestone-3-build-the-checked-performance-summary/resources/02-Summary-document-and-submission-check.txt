@@ -1,0 +1,18 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 18: Milestone 3: Build the Checked Performance Summary
+Resource: Summary document and submission check
+Purpose: Copy-ready example of the qualified narrative, exception entries, source-referenced findings, and final submission checks.
+
+Create WeeklyOps_Summary.docx. Short narrative: For orders received October 12–18, five of six were completed by the week-end snapshot. Three of the five completed orders were on time, a 60 percent rate against an 85 percent target. The equivalent October 5–11 cohort had four of five completed orders on time, or 80 percent. The current rate is 20 percentage points lower than the prior week and 25 percentage points below target. The cause of the rate difference is an open question; the approved order fields record outcomes, not causes.
+Exceptions — columns OrderID | Recorded state | Source | Follow-up question:
+202 | Completed; OnTime No | Orders!A9:D9 | Does an approved operational record explain the timing?
+205 | Completed; OnTime No | Orders!A12:D12 | Does an approved operational record explain the timing?
+206 | Pending at October 18 week end; OnTime blank | Orders!A13:D13 | Has its status since been updated?
+Three findings:
+1. Five of six orders received October 12–18 were completed by their week-end snapshot, the same completed count as the October 5–11 cohort. Sources: Orders!A8:D13; Orders!A2:D7; KPI!B4:C5.
+2. Three of five completed current-week orders were on time, a 60 percent rate and 25 percentage points below the 85 percent target. Sources: Orders!A8:D13; Targets!A2:B2; KPI!B5:B9.
+3. Two current-week completed orders, 202 and 205, were marked not on time, compared with one prior-week completed order, 105. Sources: Orders!A9:D9; Orders!A12:D12; Orders!A6:D6; KPI!B11:C11.
+Copilot request to type in Excel: 'Using the Orders table and checked KPI sheet, draft a short operations-manager summary for the October 12–18, 2026 received-order cohort against October 5–11. Use the week-end status snapshots. State received orders, completed orders, on-time completed orders, the completed-order denominator, the 85% target, and differences between rates in percentage points. Keep pending orders outside the completed-order on-time rate. Use only the workbook's recorded outcomes; if a cause is not recorded, call it an open question. Treat the response as a draft for checking against KPI and SourceIndex.'
+Submission check: Workbook and document open; both weeks use received-order cohorts and their respective week-end snapshots; 3/5 and 4/5 are the rate populations; target is read from Targets!B2; rate gaps are stated in percentage points; exception IDs and source row addresses agree; each numbered finding cites supporting rows and calculations; ValidationLog contains a source-row tally independent of the KPI formulas; no causal explanation has been promoted into a finding.
+Microsoft product references: Copilot's Excel side pane and question-answer behavior ([support.microsoft.com](https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel?utm_source=openai)); Excel tables and structured references ([support.microsoft.com](https://support.microsoft.com/en-us/excel/using-structured-references-with-excel-tables?utm_source=openai)); COUNTIFS criteria behavior ([support.microsoft.com](https://support.microsoft.com/en-gb/excel/functions/countifs-function?utm_source=openai)).
+
+Verified course plan date: 2026-10-23

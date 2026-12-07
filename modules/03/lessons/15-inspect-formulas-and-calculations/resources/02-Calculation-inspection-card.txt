@@ -1,0 +1,14 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 15: Inspect Formulas and Calculations
+Resource: Calculation inspection card
+Purpose: Apply the same verification steps to a suggested operations measure.
+
+1. Identify the table, referenced columns, reporting dates, and cutoff used by the suggested answer.
+2. Read the suggested formula or calculation and inspect its referenced rows or ranges. Copilot in Excel can return source references and suggest or explain formulas, but generated calculations still need review. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel?utm_source=openai))
+3. Count the eligible denominator independently; distinguish an eligible zero from an ineligible blank.
+4. Recalculate the numerator from the same eligible population and check representative row IDs.
+5. Calculate the rate from those two checked counts; leave it undefined if the denominator is zero.
+6. Count and inspect exclusions separately. Give missing or unusable dates a visible exception count instead of silently dropping their rows.
+7. For a cutoff snapshot, verify the status, due-date condition, and strictness of the comparison. Record open rows with no due date separately.
+8. Keep the checked formula, cutoff, result, and exception count beside the measure so another reviewer can reproduce it.
+
+Verified course plan date: 2026-10-23

@@ -1,0 +1,42 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 19: Build a Presentation from the Reviewed Brief
+Resource: Reviewed Weekly Brief Demo Source
+Purpose: Provides a complete fictional reviewed narrative and checked KPI table for practicing the five-slide planning method.
+
+PRACTICE SOURCE BRIEF
+
+Scenario: Fictional weekly operations briefing
+Audience: Operations Leadership Team
+Reporting period: Week ending October 16, 2026
+Source cutoff: October 19, 2026 at 12:00 p.m.
+
+REVIEWED NARRATIVE
+Eligible order volume finished above target, but on-time dispatch remained below target and closing backlog increased from the prior week. East and West recorded the lowest regional on-time results and together accounted for most late dispatches. The reviewed sources confirm the observed regional pattern but do not confirm its cause. Leadership attention should focus on restoring dispatch performance without losing the weekly throughput gain.
+
+CHECKED KPI TABLE
+Metric | Actual | Comparator | Variance | Unit
+Eligible orders | 2,480 | Target 2,400 | +80; +3.3% | Orders
+On-time dispatch | 94.2% | Target 95.0% | -0.8 percentage points | Percentage of eligible orders
+Closing backlog | 186 | Prior week 154 | +32; +20.8% | Orders
+
+CHECKED REGIONAL TABLE
+Region | Eligible orders | Late dispatches | On-time dispatch
+North | 620 | 18 | 97.1%
+South | 710 | 33 | 95.4%
+East | 580 | 43 | 92.6%
+West | 570 | 50 | 91.2%
+Total | 2,480 | 144 | 94.2%
+
+REVIEWED EXCEPTION
+East and West together recorded 93 of the 144 late dispatches. No reviewed source confirms the cause of the regional difference.
+
+CONFIRMED ACTIONS
+1. The Regional Operations Manager began twice-daily backlog reviews for East and West on October 19, 2026.
+2. The Workforce Planning Lead approved one week of temporary shift coverage for West beginning October 19, 2026.
+
+DECISION OR SUPPORT NEEDED
+Leadership approval is requested for a West backup-carrier pilot running October 26 through October 30, 2026. The proposed cost cap is $4,000. Procurement support is requested if the pilot is approved.
+
+UNCONFIRMED MEETING ITEM
+Meeting notes mention a proposed daily carrier escalation huddle. The proposal has not yet been confirmed as an agreed action. Use the placeholder "[Pending meeting evidence review]" if the presentation structure needs to reserve space for it.
+
+Verified course plan date: 2026-10-23

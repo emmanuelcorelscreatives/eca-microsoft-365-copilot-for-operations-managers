@@ -1,0 +1,30 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 8: Review and Improve the Procedure
+Resource: Weekly Dispatch Procedure - Draft
+Purpose: Supplies the intentionally flawed procedure used for the line-by-line review.
+
+WEEKLY DISPATCH PROCEDURE
+Status: Approved
+
+PURPOSE
+Release customer orders to the warehouse for dispatch.
+
+SCOPE
+This procedure applies to orders received by 3:00 p.m. for same-day processing.
+
+ROLES
+The Dispatch Coordinator prepares and approves each batch. The supervisor helps if there is a problem.
+
+PROCEDURE STEPS
+1. Release all orders on the Ready to Dispatch list to the Warehouse Queue.
+2. Check the orders for payment holds, allocated stock and address problems.
+3. Set the batch status to Approved.
+4. Handle urgent orders quickly and tell the relevant person.
+5. Save the batch information.
+
+EXCEPTIONS
+If OrderFlow is unavailable, release orders offline and update the system later. Fix incomplete orders when possible.
+
+ESCALATION
+Tell the appropriate manager about serious issues.
+
+Verified course plan date: 2026-10-23

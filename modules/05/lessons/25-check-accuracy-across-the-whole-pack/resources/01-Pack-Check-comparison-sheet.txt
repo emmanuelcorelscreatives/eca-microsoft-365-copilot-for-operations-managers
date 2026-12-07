@@ -1,0 +1,15 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 25: Check Accuracy Across the Whole Pack
+Resource: Pack Check comparison sheet
+Purpose: A reusable cross-output grid and a complete fictional example for tracing repeated claims to approved sources.
+
+Create a worksheet named Pack Check with these columns: Field | Approved source and version | Summary | Slides, including chart and notes | Action list | Email draft | Resolution. Create rows for: Reporting period; Information cutoff; Completed orders and unit; Target and unit; Variance and unit; Decision and its status; Action and its status; Action owner; Action due date; Other repeated commitments. Enter Not stated when an output does not make the claim. Use Match only after comparing the whole statement with its approved source. Record the location and correction in Resolution.
+
+Fictional source fixture, version 1: Checked KPI!B2 = October 5–11, 2026; Checked KPI!B3 = October 12, 2026, 09:00 ET; Checked KPI!B5 = 184 completed orders; Checked KPI!B6 = 200 target orders; Checked KPI!B7 = -16 orders against target. Action Register, AR-07 = Maya Chen to confirm carrier pickup window by October 14, 2026. Action Register, D-04 = Continue manual dispatch review through October 14. These records do not establish that confirmation or restoration has occurred.
+
+Initial output discrepancies in the example: Word summary = 184 completed orders and 16 below target; PowerPoint performance slide = 181 completed orders and 19 below target; PowerPoint operations slide = automatic routing restored October 11; Outlook draft = AR-07 due October 13 and a promise of routing restoration by October 14. Correct the slide figures and decision statement against the approved sources; correct the email action date and remove the unsupported promise.
+
+Alternate approved fixture for practicing a source revision at the SAME information cutoff: Checked KPI v2!B2 = October 5–11, 2026; Checked KPI v2!B3 = October 12, 2026, 09:00 ET; Checked KPI v2!B5 = 186 completed orders; Checked KPI v2!B6 = 200 target orders; Checked KPI v2!B7 = -14 orders against target. Mark version 2 as superseding version 1. Find and update every repeated total, variance, chart label, note, and related sentence. Leave an action record unchanged if it does not repeat a revised claim. Recheck the complete grid before marking it reconciled.
+
+Microsoft’s guidance recommends checking Copilot claims against their source material and treating Copilot’s feedback as a signal rather than final authority. Excel for the web supports editing workbook cells; Word for the web supports finding document text; PowerPoint for the web supports editing slides; Outlook on the web retains message drafts. ([support.microsoft.com](https://support.microsoft.com/en-us/microsoft-365-copilot/validate-copilot-output?utm_source=openai))
+
+Verified course plan date: 2026-10-23

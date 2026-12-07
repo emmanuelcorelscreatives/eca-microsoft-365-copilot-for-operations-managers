@@ -1,0 +1,31 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 24: Milestone 4: Assemble Slides and the Action Register
+Resource: Fictional milestone practice inputs
+Purpose: Complete, internally consistent example values and evidence for recreating the demonstrated briefing and register.
+
+All entries below are fictional practice material.
+
+Checked KPIs.xlsx — sheet Weekly
+A2 Reporting period | B2 October 12–18, 2026
+A3 Eligible orders | B3 200
+A4 On-time orders | B4 184
+A5 On-time rate | B5 92%
+A6 Target on-time rate | B6 95%
+A7 Gap to target | B7 −3 percentage points
+A8 Late orders | B8 16
+A9 Late orders awaiting carrier scan | B9 6
+A10 Backlog at end-of-week cutoff | B10 12
+The six in B9 are a subset of the 16 in B8.
+
+Reviewed Findings.docx — reviewed narrative for the same reporting week
+1. Of 200 eligible orders, 184 were on time: 92% versus a 95% target, three percentage points below target. Reference: Checked KPIs.xlsx, Weekly!B3:B7.
+2. Six of the 16 late orders were awaiting a carrier scan. This is a status, not an established cause of lateness. Reference: Checked KPIs.xlsx, Weekly!B8:B9.
+3. Backlog at the end-of-week cutoff was 12 orders. Reference: Checked KPIs.xlsx, Weekly!B10.
+
+Meeting Notes.docx — fictional meeting on October 22, 2026; permission-cleared practice evidence
+10:02 — Maya: “I’ll verify the carrier-scan status for the six affected late orders by Tuesday, October 27.”
+10:06 — Leo: “I’ll send the backlog split by age by Monday, October 26.”
+10:08 — Dana: “We should decide who will own the exception-desk update and when.” No owner or due date was agreed in this note.
+
+Five-slide template structure: 1 Weekly picture; 2 On-time performance; 3 Late-order exception; 4 Backlog; 5 Actions and open confirmation. Use ordinary editable PowerPoint title, body, and source-line placeholders.
+
+Verified course plan date: 2026-10-23

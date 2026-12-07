@@ -1,0 +1,47 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 26: Review Confidentiality and Audience Access
+Resource: Completed Fictional Pack Review
+Purpose: A completed example matching the lesson demonstration, suitable for comparison with a learner’s own pre-distribution review.
+
+COMPLETED FICTIONAL PACK REVIEW
+
+Message: Weekly Operations Pack — Week Ending 16 October 2026
+Business purpose: Provide regional operations leaders with the reviewed weekly briefing and current action status.
+Approved classification: Confidential - Internal
+Release status: Ready for required review — email remains unsent
+
+APPROVED AUDIENCE
+- Mia Chen — Regional Operations Director
+- Omar Reed — Warehouse Manager
+- Priya Shah — Finance Business Partner
+
+REMOVED RECIPIENT
+- Leo Park — External contact; not approved to receive the complete internal pack
+
+MESSAGE CONTENT CHANGES
+- Removed employee names and medical absence details.
+- Retained the operational statement: Two shifts remain uncovered through Tuesday.
+- Removed customer name, phone number, and order number.
+- Retained the operational statement: One priority order requires customer follow-up.
+
+ATTACHMENT DECISIONS
+- KEEP: Weekly Operations Pack.pptx — reviewed leadership briefing; Confidential - Internal.
+- REMOVE: Raw Order Export.xlsx — includes unnecessary customer-level contact details and raw source data.
+- REMOVE: Staff Coverage Notes.docx — includes employee names, absence details, and informal manager notes.
+
+LINK DECISION
+- KEEP: Weekly Action Register.xlsx.
+- Permission: Recipients can View.
+- Existing access checked through Manage access.
+- Approved group: Regional Operations Leadership — Can view.
+- No wider active sharing link recorded.
+
+FINAL CHECK
+PASS — Message content minimized.
+PASS — Recipient list matches the approved audience.
+PASS — Unnecessary attachments removed.
+PASS — Required link restricted to view access.
+PASS — Existing file access reviewed.
+PASS — Email and briefing classified Confidential - Internal.
+PASS — Send was not selected.
+
+Verified course plan date: 2026-10-23

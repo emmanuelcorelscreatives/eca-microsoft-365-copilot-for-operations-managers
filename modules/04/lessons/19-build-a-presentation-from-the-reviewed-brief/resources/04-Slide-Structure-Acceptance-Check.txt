@@ -1,0 +1,36 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 19: Build a Presentation from the Reviewed Brief
+Resource: Slide Structure Acceptance Check
+Purpose: Helps the student decide whether a proposed operations briefing outline is concise, decision-focused, and grounded in reviewed inputs.
+
+DECISION PATH
+[ ] Slide 1 states the main operating result rather than using a generic update title.
+[ ] Slide 2 presents the comparisons that support the headline.
+[ ] Slide 3 identifies important exceptions or regional patterns.
+[ ] Slide 4 contains only confirmed actions or clearly marked placeholders.
+[ ] Slide 5 states the exact decision or support requested.
+
+SOURCE BOUNDARY
+[ ] Every slide maps to the reviewed narrative, checked KPI table, or another approved section of the brief.
+[ ] No slide introduces external facts or general industry information.
+[ ] Observed patterns are not presented as confirmed causes.
+[ ] Unconfirmed meeting-derived actions use "[Pending meeting evidence review]".
+[ ] Proposed owners, dates, costs, and commitments appear only when supported by the reviewed source.
+
+CONCISION
+[ ] The outline contains five slides.
+[ ] Each slide answers one audience question.
+[ ] Each slide has one decision-focused title.
+[ ] Each slide has no more than three supporting points.
+[ ] The same detailed evidence is not repeated across several slides.
+
+ORDER
+[ ] The story moves from headline to evidence.
+[ ] Exceptions follow the overall comparison.
+[ ] Confirmed actions follow the exceptions they address.
+[ ] The requested leadership decision closes the briefing.
+
+FINAL FILE
+[ ] The accepted structure is recorded in PowerPoint.
+[ ] The file is saved as "Weekly_Operations_Briefing_Outline.pptx".
+
+Verified course plan date: 2026-10-23

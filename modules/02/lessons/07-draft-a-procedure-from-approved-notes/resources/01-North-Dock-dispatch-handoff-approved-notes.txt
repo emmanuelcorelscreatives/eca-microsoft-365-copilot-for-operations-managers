@@ -1,0 +1,31 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 7: Draft a Procedure from Approved Notes
+Resource: North Dock dispatch handoff approved notes
+Purpose: Fictional approved source for the exercise. Paste into Word and save as North Dock dispatch handoff approved notes.docx before following the demonstration.
+
+North Dock dispatch handoff — approved notes for course exercise
+
+Purpose
+Prepare a weekday handoff of North Dock dispatch exceptions to the shift lead.
+
+Scope
+Use open North Dock orders in the order tracker whose planned dispatch date is today or blank. Do not include closed orders or orders for other teams.
+
+Roles
+The coordinator checks the records, prepares the exception list, and sends the handoff. The shift lead records an owner and next update time for each exception. The operations manager receives the escalations specified below.
+
+Workflow
+1. At 3:00 p.m. on weekdays, the coordinator identifies in-scope orders in the order tracker.
+2. For each order, check the planned dispatch date, tracker status, and any recorded carrier pickup confirmation.
+3. Apply the exception conditions below. When a recorded pickup confirmation agrees with the tracker status and no other listed exception applies, leave that order off the exception list.
+4. By 3:30 p.m., send the exception list to the shift lead. If there are no exceptions, send a handoff stating "No exceptions".
+
+Exception conditions and records
+- If the tracker status and carrier record explicitly disagree, label the order "Status conflict". Record both values and references to both records.
+- If the planned dispatch date or tracker status is missing, label the order "Status unconfirmed".
+- If pickup confirmation is absent and neither condition above applies, label the order "Pending pickup".
+- For every exception, record the order ID, available planned dispatch date, available tracker status, available pickup information, exception label, and evidence reference.
+
+Escalation
+After receiving the list, the shift lead records an owner and a next update time for each exception. The shift lead escalates unresolved status conflicts or unknown details to the operations manager before 4:00 p.m.
+
+Verified course plan date: 2026-10-23

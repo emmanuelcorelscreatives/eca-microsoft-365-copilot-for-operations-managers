@@ -1,0 +1,17 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 21: Use Meeting Evidence with Permission
+Resource: Fictional Weekly Operations Sync supplied notes
+Purpose: Permission-cleared practice source for checking authorized use and incomplete meeting coverage.
+
+Weekly Operations Sync — supplied notes
+Fictional course example
+Meeting date: October 16, 2026
+Scheduled time: 9:00–9:30
+Meeting organizer and note owner: Dana
+
+Permission statement: Dana approved these supplied notes for drafting the internal weekly operations pack in the team's approved Microsoft 365 Copilot workspace. Permitted audience: Ops Reporting group. External sharing is not approved.
+
+Capture statement: Notes were taken from 9:12 through 9:27 only. The interval from 9:00 through 9:11 and the interval from 9:28 through 9:30 were not captured in these notes. No transcript or recording accompanies this supplied document.
+
+Meeting-note excerpt, 9:12–9:27: The group discussed the weekly operations pack and the need to check supporting material before including meeting statements. These notes do not record a complete account of the meeting.
+
+Verified course plan date: 2026-10-23

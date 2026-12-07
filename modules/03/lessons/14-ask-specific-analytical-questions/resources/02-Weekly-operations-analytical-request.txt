@@ -1,0 +1,19 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 14: Ask Specific Analytical Questions
+Resource: Weekly operations analytical request
+Purpose: Provide the complete reusable question demonstrated in the Copilot prompt field.
+
+Use only the OperationsOrders and ApprovedTargets tables in this workbook. Do not bring in other files or sources.
+
+Count distinct OrderID values where StatusAtCutoff is Completed and CompletedDate is October 12 through October 18, 2026, inclusive. Report completed orders as a count. Show the number of eligible rows and list any excluded duplicate or undated orders separately.
+
+Among those weekly completed orders, use only rows with valid CompletedDate and PromisedDate values. Count an order as on time when CompletedDate is on or before PromisedDate. Return the on-time order count, the eligible completed-order count used as the denominator, and the on-time rate as a percentage.
+
+List the OrderID and missing field for each Completed order with no CompletedDate, and for each weekly completed order with no PromisedDate. Keep these groups separate. Do not assign an undated completion to this week.
+
+At the October 19, 2026, 00:00 cutoff, count distinct OrderID values whose StatusAtCutoff is Open. This is the open-backlog count in orders, regardless of creation week. Within that same open population, count overdue orders only when PromisedDate is before October 19, 2026. List their OrderID values. Separately list open orders with no PromisedDate; do not call them overdue.
+
+Use the matching approved rows in ApprovedTargets for CompletedOrders and OnTimeRate for the October 12–18 week, and OpenBacklog for the October 19 cutoff. For each metric, show its actual value, target value, unit, eligible population, and actual minus target. Express the on-time-rate difference in percentage points, not percent change. Label a positive OpenBacklog difference as above the backlog limit. If a target period, unit, or population does not match, identify that mismatch instead of calculating a variance.
+
+Present the results in a compact table, followed by the exception OrderID lists. State the included population for each result and identify any requested result that the supplied rows cannot support.
+
+Verified course plan date: 2026-10-23

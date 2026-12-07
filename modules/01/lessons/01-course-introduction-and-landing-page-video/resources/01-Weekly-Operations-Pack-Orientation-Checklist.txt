@@ -1,0 +1,30 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 1: Course Introduction and Landing-Page Video
+Resource: Weekly Operations Pack Orientation Checklist
+Purpose: Help learners identify the four final-pack deliverables and consistently distinguish the draft, check and review stages.
+
+WEEKLY OPERATIONS PACK ORIENTATION CHECKLIST
+
+FINAL-PACK DELIVERABLES
+[ ] Performance summary — presents the reporting period, checked performance measures, concise interpretation and important exceptions.
+[ ] Five-slide briefing — presents the reviewed findings as a short overview, performance story, exceptions, decisions and actions.
+[ ] Action list — records supported actions, confirmed owners, confirmed due dates, status and relevant evidence.
+[ ] Follow-up email — communicates verified facts, explicit requests and supported commitments without introducing new claims.
+
+THREE-STAGE APPROACH
+[ ] DRAFT — A workable first version has been produced and is clearly treated as working material.
+[ ] CHECK — Material figures, dates, statements, owners and commitments have been compared with trusted evidence or an ordinary calculation.
+[ ] REVIEW — A responsible person has considered the complete pack, its audience, unresolved gaps, access and readiness for release.
+
+PACK-LEVEL QUESTIONS
+[ ] Do all four deliverables cover the same reporting period?
+[ ] Are repeated figures and comparison labels consistent?
+[ ] Does the briefing use only findings supported by the checked summary?
+[ ] Does the email agree with the action list about owners, dates and commitments?
+[ ] Are missing or unresolved details visible rather than presented as facts?
+[ ] Is every deliverable still marked as a draft until checking and human review are complete?
+
+MEMORY TEST
+Four deliverables: performance summary, five-slide briefing, action list and follow-up email.
+Three stages: draft, check and review.
+
+Verified course plan date: 2026-10-23

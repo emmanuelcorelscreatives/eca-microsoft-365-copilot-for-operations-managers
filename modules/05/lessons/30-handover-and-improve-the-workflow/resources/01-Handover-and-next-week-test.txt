@@ -1,0 +1,28 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 30: Handover and Improve the Workflow
+Resource: Handover and next-week test
+Purpose: Fill-in record for an internal handover, an effort comparison, and two next-week workflow tests.
+
+HANDOVER RECORD
+Reporting week: __________  Cutoff and time zone: __________  Pack version: __________
+Pack location: __________
+Numerical reviewer: __________  Check requested: __________  Review outcome and date: __________
+Operational owner: __________  Decision requested: __________  Decision and date: __________
+Corrections made (repeat per item): File and location __________; earlier wording or figure __________; corrected wording or figure __________; supporting check __________; person to inspect __________.
+Unresolved limitations (repeat per item): Exact claim or missing input __________; treatment in pack __________; confirmation owner __________; follow-up point __________.
+Release record: Intended audience __________; recipient/access check __________; status NOT RELEASED / REVISION REQUIRED / AUTHORIZED FOR DISTRIBUTION; authorized decision-maker __________; decision time __________; distribution time, if actually sent __________.
+
+EFFORT RECORD — minutes
+Activity | Manual baseline | Assisted run | Baseline observed or estimated? | Same work included on both sides?
+Preparation | ____ | ____ | ____ | ____
+Checking | ____ | ____ | ____ | ____
+Correction | ____ | ____ | ____ | ____
+Total | ____ | ____
+Difference, manual minus assisted: ____ minutes. Record start/stop evidence or the basis of each estimate: __________. Describe the comparison without claiming that one week predicts future savings: __________.
+
+NEXT-WEEK CHECKLIST TEST
+Reporting week and proposed cutoff: __________
+Changed-cutoff test: Update the input request and saved instruction; check time available for validation and both reviews; name the person who can approve a revised timetable. Outcome: __________.
+Missing-input test: Name the absent source and request owner; mark dependent claims; omit unsupported figures; present wait-versus-limited-version options to the operational owner if permitted; hold release until the decision is recorded. Outcome: __________.
+Change to make before the next reporting run: __________  Owner: __________  Due before: __________.
+
+Verified course plan date: 2026-10-23

@@ -1,0 +1,27 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 27: Resolve Gaps and Unsupported Claims
+Resource: Practice validation log and evidence
+Purpose: Re-create the fictional exercise and reuse the log fields for your own corrections and confirmation requests.
+
+Fictional practice pack; reporting week ending October 16, 2026.
+
+Checked KPI worksheet
+Cell A1: Metric | B1: Value
+A2: Orders received | B2: 240
+A3: Orders shipped | B3: 228
+A4: On-time shipments | B4: 210
+A5: On-time rate | B5 formula: =B4/B3 | Display B5 as percentage to one decimal place: 92.1%
+Definition used in this exercise: on-time shipments divided by eligible shipped orders.
+
+Reviewed dispatch note, Friday October 16, 2026, 17:00 cutoff: Carrier backlog: 11 cases still open.
+Reviewed meeting extract: Weekend catch-up proposed. No action owner accepted and no deadline agreed in this extract.
+
+Validation log columns: ID | Pack location | Draft claim | Evidence and cutoff | Status | Recorded change | Confirmation responsible | Confirmation request | Last checked
+G-01 | Summary; slide 2; email draft | On-time shipments were 94.0% | Checked KPI!B3:B5; week ending 16 Oct 2026 | Corrected | Replace 94.0% with 92.1% in all three drafts; state 210 of 228 eligible shipments | [blank] | [blank] | Record your check date
+G-02 | Summary; slide 4; email draft | Carrier backlog was cleared Friday | Reviewed dispatch note, 16 Oct 2026, 17:00: 11 cases open | Paused | Remove clearance claim from three drafts; retain the Friday status only with its cutoff | Maya Chen | Confirm whether the 11 cases closed and provide a dated dispatch record establishing when | Record your check date
+G-03 | Action register; follow-up draft | Noah Patel owns weekend catch-up, due Monday | Reviewed meeting extract: catch-up proposed; no accepted owner or agreed deadline | Open question | Remove owner and due-date assertions | Maya Chen | Confirm whether the action was agreed, who accepted ownership, and what deadline was agreed; provide dated evidence | Record your check date
+
+Blank row to copy: ID | Pack location | Exact draft claim or question | Approved evidence and cutoff | Corrected / Paused / Open question | Exact change made across drafts | One named person responsible for obtaining confirmation, if needed | Specific question and evidence requested | Date actually checked
+
+Microsoft’s guidance is to compare Copilot-generated claims with their underlying material and verify before relying on them; fluent output alone is not confirmation. ([support.microsoft.com](https://support.microsoft.com/en-us/microsoft-365-copilot/validate-copilot-output?utm_source=openai))
+
+Verified course plan date: 2026-10-23

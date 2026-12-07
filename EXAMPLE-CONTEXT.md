@@ -1,0 +1,17 @@
+# Weekly pack: source boundaries
+
+The course teaches an auditable workflow. Its worked packets are not automatically one validated source bundle. Keep a packet name, source version, reporting period, cutoff, eligible population and approval/use boundary beside each claim.
+
+- **Lesson6 Northstar task brief:** October12–18 with October19 09:00 team-local information cutoff. Its index identifies source roles but supplies no order counts or exception results. S-05 is missing; S-06 is not approved for that brief. Later lesson materials do not silently satisfy those original availability/approval gaps.
+- **Lessons7–12 procedure/correspondence:** Copy only the operational rules supported by the particular approved notes/thread. A draft, request or suggestion is not a recorded commitment or procedure approval. Keep the exercise packets distinct unless you can trace the shared version.
+- **Lesson14 OperationsOrders:** Completion-date week and October19 00:00 backlog snapshot. O101/O102/O103 are weekly completions; only O101/O102 have both dates, so the eligible on-time result is1/2=50%. O104 lacks completion date; O103 lacks promised date. Open backlog3, overdue1(O106), open without promised date1(O108). Compared to the fictional matching targets:3−4=−1order,50%−85%=−35percentage points,3−2=+1order above backlog limit. This is not the milestone18 intake-week measure.
+- **Lesson15 WeeklyOrders:** Uses **OrderDate** for its completed-order cohort;6completed,4date-eligible,3on time=75%. Its scratch50% uses the wrong denominator. It has a different date cutoff and ID set from lesson14 and must not overwrite those results.
+- **Lesson16 comparison:** September Standard rates90%/93% differ3points or3.33% relative. Adding Express gives a different service mix,85.83%, not evidence that equivalent Standard performance fell. Relative change from a zero prior rate is undefined.
+- **Lesson18 WeeklyOps M3:** Twelve fictional received-order rows with each intake week's own week-end outcome snapshot. Current completed-cohort on-time3/5=60%, prior4/5=80%; target85%. Gaps−25points and−20points. [Workbook and checks](modules/03/lessons/18-milestone-3-build-the-checked-performance-summary/practice/README.md). Neither completion-date throughput nor all Open backlog can be inferred from these columns.
+- **Later presentation/meeting packets:** Use the reviewed brief and meeting record supplied for that particular exercise. A participant mentioning a possible owner or deadline does not confirm their acceptance. Meeting availability is not permission to process its contents. A source meeting excluded from lesson6 remains excluded there unless an actual revised use decision is supplied.
+
+## Reuse for your final pack
+
+Pick the exact approved packet version for each deliverable and record the choice. If reusing the M3 workbook for a final pack, carry its intake-cohort definition, source IDs, target and unresolved causes forward explicitly. Do not copy a later slide's number into it because the date labels look similar. Reconcile conflicting claims in the validation log rather than selecting whichever result looks better.
+
+Every fictional “approved” designation is an input within the exercise, not authorization to upload organizational data, send correspondence, create real commitments or publish the pack. Work locally/manual where Copilot features are unavailable. Keep actual learner checks separate from worked example logs. Human review, appropriate permission and access checks remain required before any real distribution.

@@ -1,0 +1,12 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 21: Use Meeting Evidence with Permission
+Resource: Meeting evidence boundary register
+Purpose: Reusable fields and completed fictional example for selecting meeting sources before using their content.
+
+Worksheet name: Meeting Evidence Boundary
+Columns: Source | Owner and authorization | Permitted audience | Capture coverage | Gaps or restrictions | Use decision | Follow-up
+Row 2: Supplied meeting notes | Dana approved internal weekly pack use in approved workspace | Ops Reporting group | October 16, 2026, 9:12–9:27 | 9:00–9:11 and 9:28–9:30 not captured; no external sharing | Use only within stated scope and captured interval | Retain permission and coverage with source
+Row 3: Transcript check | Authorization not established | Not established | Not supplied or access not established | No transcript supplied with this example | Do not use as evidence | Ask Dana whether an authorized transcript is available and who may use it
+
+For another meeting, add a separate row for each candidate source. Record the source owner, approved use, audience, covered time, missing portions, restrictions, decision, and access follow-up before using meeting content.
+
+Verified course plan date: 2026-10-23

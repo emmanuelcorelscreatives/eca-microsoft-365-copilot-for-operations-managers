@@ -1,0 +1,44 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 11: Draft a Professional Follow-Up
+Resource: Professional Follow-Up Review Checklist
+Purpose: Use this checklist to review a Copilot-assisted follow-up before it is approved or sent.
+
+PROFESSIONAL FOLLOW-UP REVIEW CHECKLIST
+
+SOURCE BOUNDARY
+[ ] I used the corrected or approved correspondence summary.
+[ ] Every factual statement can be traced to that summary.
+[ ] Superseded dates, versions, and commitments have been removed.
+
+SUBJECT AND RECIPIENT
+[ ] The recipient is correct.
+[ ] The subject identifies the topic and the required response or deadline.
+
+VERIFIED FACTS
+[ ] Changed dates or commitments are stated clearly.
+[ ] Names, dates, times, quantities, and deliverables match the source.
+[ ] I have not added an explanation that the source does not support.
+
+EXPLICIT ASK
+[ ] The message says exactly what the recipient needs to decide, provide, or confirm.
+[ ] The response deadline is supported by the approved summary.
+[ ] The ask can be answered directly.
+
+SUPPORTED COMMITMENTS
+[ ] Each promise names the responsible person or team.
+[ ] Each promised deliverable and deadline is supported.
+[ ] Any condition or dependency attached to a commitment is preserved.
+
+OPEN DEPENDENCIES
+[ ] Unconfirmed information is described as unconfirmed.
+[ ] I have not invented an owner, date, expected outcome, or assurance.
+[ ] The message explains how work should proceed while the dependency remains open.
+
+FINAL CONTROL
+[ ] The message is concise and professional.
+[ ] I reread it from the recipient’s point of view.
+[ ] The message remains unsent until the authorized review is complete.
+[ ] The recipient, subject, and saved draft have been checked in "Drafts".
+
+Outlook’s Copilot drafting workflow supports generating a draft, keeping it, and editing the resulting message before sending. Outlook also stores unfinished messages in "Drafts". ([support.microsoft.com](https://support.microsoft.com/en-us/outlook/copilot-pages/draft-an-email-message-with-copilot-in-outlook?utm_source=openai))
+
+Verified course plan date: 2026-10-23

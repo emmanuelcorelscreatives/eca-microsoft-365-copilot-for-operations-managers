@@ -1,0 +1,16 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 5: Request Evidence and Flag Missing Information
+Resource: Practice notes and evidence-request instruction
+Purpose: A copyable fictional example for revising a weekly-update instruction.
+
+Draft a short dispatch update for the operations manager for October 12–16, 2026. Use only practice Notes A–C below. Do not include customer names or addresses. Keep the update short.
+
+Return three sections: Supported facts, Proposed next step, and Gaps or conflicts. In Supported facts, put the note letter beside each factual claim and include a brief supporting phrase where helpful. If no source reference is available, say so and mark the claim as needing confirmation. Keep suggestions in Proposed next step; do not describe a suggestion as a decision or an established cause. In Gaps or conflicts, use 'Not stated in supplied notes' for missing details and 'Conflict—needs confirmation' for disagreeing notes. Don't guess causes, action owners, deadlines, or end-of-week status.
+
+Notes:
+Note A | Monday, October 12: Eight dispatch orders were held for address checks.
+Note B | Tuesday, October 13: Six of those eight holds were released; two were still on hold when this note was written.
+Note C | Wednesday, October 14: The team requested an idea to prevent repeat holds. No action owner or deadline was recorded.
+
+Reusable addition for another approved-source instruction: Beside each factual claim, give an available source link, file or message identifier, or supplied note label. If no reference is available, mark the claim as needing confirmation. Keep proposed actions separate from supported facts. Label missing details and source disagreements; do not invent causes, owners, dates, or outcomes.
+
+Verified course plan date: 2026-10-23

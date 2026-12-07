@@ -1,0 +1,27 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 17: Challenge Unsupported Conclusions
+Resource: Finding Review practice sheet
+Purpose: Recreate the fictional Excel example and practice separating a checked observation from an unverified explanation.
+
+Workbook: Weekly_review.xlsx
+Sheet: Finding Review
+
+A1 Week | B1 Region | C1 Eligible orders | D1 On-time orders | E1 On-time rate
+A2 Oct 12-18, 2026 | B2 North | C2 20 | D2 18 | E2 90%
+A3 Oct 12-18, 2026 | B3 South | C3 10 | D3 6 | E3 60%
+
+A5 Draft finding
+A6:E6 Staff shortages caused South's weaker on-time rate.
+A8 Supporting note
+A9:E9 No staffing records included.
+
+A11 Type | B11:E11 Revised wording
+A12 Observed difference | B12:E12 For October 12-18, South's on-time rate was 60% (6 of 10 eligible orders), compared with North's 90% (18 of 20).
+A13 Proposed explanation | B13:E13 Staffing pressure may have contributed to South's lower rate; this has not been checked against staffing records.
+A14 Unanswered question | B14:E14 Do approved staffing records for October 12-18 show a relevant shortage in South, and does it help explain the on-time difference?
+
+Copilot practice prompt, using Chat only:
+Using only the checked regional rows and supporting note on 'Finding Review', split the draft finding into an observed difference, a proposed explanation, and an unanswered question. Mention the small South sample. Do not present an unverified cause as fact.
+
+Product references: Microsoft documents the Copilot entry point and Chat only mode in Excel. ([support.microsoft.com](https://support.microsoft.com/en-au/excel/copilot/get-started-with-copilot-in-excel)) Microsoft advises checking generated claims against their source material rather than treating Copilot's review as certification. ([support.microsoft.com](https://support.microsoft.com/en-us/microsoft-365-copilot/validate-copilot-output?trk=article-ssr-frontend-pulse_little-text-block))
+
+Verified course plan date: 2026-10-23

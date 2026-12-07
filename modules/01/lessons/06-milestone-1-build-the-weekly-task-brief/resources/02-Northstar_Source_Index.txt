@@ -1,0 +1,17 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 6: Milestone 1: Build the Weekly Task Brief
+Resource: Northstar_Source_Index.txt
+Purpose: Fictional source index to classify by version, purpose, availability, and permitted use.
+
+Northstar Operations — source index for reporting week October 12–18, 2026
+Status assessed at October 19, 2026, 9:00 a.m. team local time. This index describes candidate inputs; it does not contain their underlying records or certify any result.
+ID | Source | Version | Intended purpose | Availability at cutoff | Approved for this brief
+S-01 | Orders export | v2 | Locate order activity for the reporting week | Available | Yes
+S-02 | Targets sheet | v1.1 | Identify applicable targets | Available | Yes
+S-03 | Approved operations notes | v1.2 | Provide approved operational context | Available | Yes
+S-04 | Email export | v1 | Locate requests and stated decisions | Available | Yes
+S-05 | Exception log | v3 | Identify recorded exceptions for the reporting week | Not delivered | Yes, when delivered and checked; unavailable at this cutoff
+S-06 | Meeting transcript | v1 | Meeting record | Available | No; outside this brief’s approved sources
+Inventory question arising from S-05: Which exceptions were recorded for the reporting week? Leave unanswered until an approved input is delivered and checked.
+Use boundary: The existence of S-06 does not authorize its use in this brief. No entry supplies a weekly count, an exception finding, an owner, a deadline, or an approval.
+
+Verified course plan date: 2026-10-23

@@ -1,0 +1,32 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 22: Extract Decisions, Actions and Open Questions
+Resource: Meeting Classification Check
+Purpose: Quick review checklist for validating the first-pass register against its source evidence.
+
+MEETING CLASSIFICATION CHECK
+
+For every row:
+[ ] Assign exactly one classification.
+[ ] Include a stable evidence reference.
+[ ] Include a short evidence excerpt that supports the classification.
+[ ] Keep the register entry within the meaning of the source wording.
+[ ] Do not add an owner, date, reason, outcome, or commitment that the evidence does not state.
+[ ] Split an exchange when it contains more than one material register item.
+
+Decision:
+[ ] The evidence shows a settled direction, choice, approval, rejection, or boundary.
+[ ] Closure or agreement is visible in the source.
+
+Agreed action:
+[ ] The evidence describes future work.
+[ ] The evidence shows an explicit commitment or acceptance.
+
+Proposed task:
+[ ] The evidence suggests possible work.
+[ ] The source does not show that the work was accepted as a commitment.
+
+Open question:
+[ ] The issue is material to the operation or report.
+[ ] The supplied evidence does not contain an answer.
+[ ] A stated need for clarification has not been converted into an action unless someone accepts that work.
+
+Verified course plan date: 2026-10-23

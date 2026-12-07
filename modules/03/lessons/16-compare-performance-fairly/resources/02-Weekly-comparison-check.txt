@@ -1,0 +1,7 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 16: Compare Performance Fairly
+Resource: Weekly comparison check
+Purpose: Keep the reported comparison tied to equivalent periods, eligible populations, and correctly named measures.
+
+Before reporting: (1) Name each period and confirm equivalent duration and cutoff. (2) State the eligible population and apply its definition to both periods. (3) For each rate, divide the matching numerator by its own eligible denominator. (4) For percentage-point change, subtract the prior rate from the current rate and label the result in points. (5) For relative change, divide that rate difference by the prior rate and label the result as relative change. (6) If the prior rate is zero, mark relative change Not defined; separately distinguish a zero rate from a week with no eligible population. (7) Keep a rate for a different service mix separate unless an equivalent comparison population is available. (8) Check any Copilot wording against the worksheet before using it. Microsoft documents Copilot’s Excel chat mode and recommends verifying generated analysis: ([support.microsoft.com](https://support.microsoft.com/en-au/excel/copilot/get-started-with-copilot-in-excel?utm_source=openai))
+
+Verified course plan date: 2026-10-23

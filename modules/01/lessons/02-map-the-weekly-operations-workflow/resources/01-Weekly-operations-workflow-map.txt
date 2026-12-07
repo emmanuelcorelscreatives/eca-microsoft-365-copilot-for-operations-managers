@@ -1,0 +1,27 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 2: Map the Weekly Operations Workflow
+Resource: Weekly operations workflow map
+Purpose: Paste the tab-separated blocks into two Excel worksheets to reproduce the demonstrated source-to-output and output-to-source views. Excel supports formatting a range as a table with headers and wrapping text for readability. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/get-started/create-and-format-tables?utm_source=openai))
+
+Example mapping, not a record of checked files. Paste the first tab-separated block into cell A1 of a blank worksheet.
+
+Source	Feeds output	Reader	Final review gate
+Order-level workbook	Weekly summary; five-slide briefing	Operations manager; leadership	Data owner checks source version and period
+Targets	Weekly summary; five-slide briefing	Operations manager; leadership	Target owner checks applicable target version
+Approved procedure notes	Weekly summary; five-slide briefing	Operations manager; leadership	Procedure owner checks approved status
+Earlier procedure notes	Weekly summary; five-slide briefing (version check only)	Operations manager; leadership	Procedure owner confirms notes are not used as current instructions
+Reporting brief	All four outputs	Operations manager; leadership; action owners; email recipients	Operations manager checks purpose and audience
+Email thread	Weekly summary; follow-up email	Operations manager; email recipients	Correspondence owner checks what the thread supports
+Meeting evidence	Action register; five-slide briefing	Action owners; leadership	Meeting organizer checks cited record before release
+Source index	All four outputs	Operations manager; leadership; action owners; email recipients	Pack owner checks input identity and version
+Period definition	All four outputs	Operations manager; leadership; action owners; email recipients	Pack owner checks period label and cutoff
+Review log	All four outputs	Operations manager; leadership; action owners; email recipients	Pack owner confirms reviews recorded before release
+
+Name a second worksheet Output view and paste this block into its cell A1. The reporting brief, source index, period definition, and review log support every row below.
+
+Output	Input route	Reader	Release gate
+Weekly summary	Order-level workbook; targets; approved procedure notes; email thread	Operations manager	Pack owner checks source and period gates; operations manager reviews summary
+Five-slide briefing	Order-level workbook; targets; approved procedure notes; meeting evidence	Leadership	Pack owner checks source and period gates; operations manager reviews briefing
+Action register	Meeting evidence	Action owners	Meeting organizer checks cited record; pack owner checks cutoff and review log
+Follow-up email	Email thread	Email recipients	Correspondence owner checks thread support; pack owner checks cutoff and review log
+
+Verified course plan date: 2026-10-23

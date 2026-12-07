@@ -1,0 +1,24 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 16: Compare Performance Fairly
+Resource: Like-for-like comparison worksheet
+Purpose: Re-create the fictional Excel example and check both change measures against the source counts.
+
+Enter in A1:E4:
+Week start	Week end	Service	Eligible orders	On-time orders
+9/7/2026	9/13/2026	Standard	100	90
+9/14/2026	9/20/2026	Standard	100	93
+9/14/2026	9/20/2026	Express	20	10
+
+F1: On-time rate
+F2: =E2/D2; fill through F4 and format as percentages with two decimal places.
+H1: Metric; I1: Value
+H2: Prior standard rate; I2: =F2
+H3: Current standard rate; I3: =F3
+H4: Change (percentage points); I4: =(I3-I2)*100; format as a number.
+H5: Relative change in rate; I5: =IF(I2=0,"Not defined",(I3-I2)/I2); format a numeric result as a percentage.
+H6: Current all-service rate (different population); I6: =(E3+E4)/(D3+D4); format as a percentage.
+K1:M1: Prior rate | Current rate | Relative change
+K2: 0%; L2: 5%; M2: =IF(K2=0,"Not defined",(L2-K2)/K2)
+Expected results from these entered values: 90%, 93%, 50%; 3 percentage points; approximately 3.33% relative change; approximately 85.83% current all-service rate; Not defined for relative change from zero.
+Excel percentage-change formatting and division-by-zero behavior: ([support.microsoft.com](https://support.microsoft.com/en-us/excel/calculate-percentages-in-excel-for-mac?utm_source=openai))
+
+Verified course plan date: 2026-10-23

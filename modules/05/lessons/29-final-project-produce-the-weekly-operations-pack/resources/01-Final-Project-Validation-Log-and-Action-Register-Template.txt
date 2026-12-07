@@ -1,0 +1,82 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 29: Final Project: Produce the Weekly Operations Pack
+Resource: Final Project Validation Log and Action Register Template
+Purpose: Provides a reusable Excel workbook structure for the action register, cross-deliverable validation evidence, weekly checklist and assessment scorecard.
+
+WORKBOOK: 03_Action_Register.xlsx
+
+SHEET 1 — Action Register
+Columns:
+ID | Classification | Statement | Evidence reference | Owner | Due date | Status | Confirmation route | Notes
+
+Classification values:
+- Confirmed decision
+- Agreed action
+- Proposed task
+- Open question
+
+Rules:
+1. Use Confirmed decision only when the source records a completed decision.
+2. Use Agreed action only when the source supports the task as a commitment.
+3. Use Proposed task when the work was suggested but not agreed.
+4. Use Open question when a fact, interpretation or decision remains unresolved.
+5. Enter Confirm when an owner or due date lacks support.
+6. Name the person or role responsible for obtaining confirmation in Confirmation route.
+
+Example rows:
+D-01 | Confirmed decision | Pilot a second carrier pickup on Tuesday and Thursday during the week of 26 October | S3 | Logistics Lead | — | Confirmed | — | Preserve the qualified pilot wording
+A-01 | Agreed action | Provide carrier pickup capacity assessment | S3 | Logistics Lead | 23 October 2026 | Open | Operations Manager | Owner and date supported
+A-02 | Proposed task | Update the late-order customer template | S3 | Confirm | Confirm | Confirmation required | Operations Manager | Do not present as a commitment
+Q-01 | Open question | Do the 22 scan delays represent late dispatch or delayed carrier scanning? | S4 | Logistics Lead | 23 October 2026 | Open | Logistics Lead | Required before final interpretation
+
+SHEET 2 — Validation Log
+Columns:
+Check ID | Item checked | Approved source | Word result | PowerPoint result | Register or email result | Outcome | Correction made | Reviewer | Review date
+
+Outcome values:
+- Pass
+- Corrected and closed
+- Confirmation required
+- Remove before release
+
+Required checks:
+V-01 Reporting period
+V-02 Reporting cutoff
+V-03 Orders-shipped value, target, absolute variance and percentage variance
+V-04 On-time-dispatch value, target and percentage-point gap
+V-05 Exception total and categories
+V-06 Confirmed decisions
+V-07 Agreed actions
+V-08 Proposed tasks
+V-09 Owners and due dates
+V-10 Open questions
+V-11 Email facts and asks
+V-12 Confidentiality and access
+
+SHEET 3 — Weekly Checklist
+Stage | Check | Complete | Evidence | Reviewer
+Inputs | Approved source files present | ☐ | | 
+Inputs | Reporting period and cutoff recorded | ☐ | | 
+Validation | KPI formulas and denominators checked | ☐ | | 
+Validation | Source references recorded | ☐ | | 
+Consistency | Word and PowerPoint figures agree | ☐ | | 
+Consistency | Email facts agree with the pack | ☐ | | 
+Commitments | Decisions, actions and proposals classified | ☐ | | 
+Commitments | Unsupported owners and dates marked Confirm | ☐ | | 
+Confidentiality | Sensitive details limited to the intended audience | ☐ | | 
+Confidentiality | OneDrive access and links reviewed | ☐ | | 
+Release | Outlook message remains unsent until approval | ☐ | | 
+Release | Every deliverable opens successfully | ☐ | | 
+Release | Validation log completed | ☐ | | 
+Repeatability | Saved instructions and fallback recorded | ☐ | | 
+
+SHEET 4 — Scorecard
+Assessment area | Weight | Suggested evidence
+Accuracy and evidence | 35% | Checked calculations, source references, supported decisions and completed validation log
+Operational usefulness | 25% | Concise summary, usable slides, clear register and explicit email asks
+Consistency and clarity | 20% | Matching period, cutoff, figures, labels, decisions and terminology
+Confidentiality and repeatability | 20% | Appropriate detail, controlled access, reusable checklist and release controls
+
+Suggested completion score: 70% or higher.
+Critical acceptance gates: correct every material numerical error, invented commitment and inappropriate disclosure before acceptance.
+
+Verified course plan date: 2026-10-23

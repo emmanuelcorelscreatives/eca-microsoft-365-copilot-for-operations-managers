@@ -1,0 +1,26 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 22: Extract Decisions, Actions and Open Questions
+Resource: Copilot Meeting-Item Classification Prompt
+Purpose: Reusable instruction for requesting an evidence-linked first pass from authorized meeting notes.
+
+Use only the attached file Weekly Operations Meeting Notes.txt.
+
+Create a first-pass register of material meeting items.
+
+Classify each item as exactly one of:
+- Decision
+- Agreed action
+- Proposed task
+- Open question
+
+Treat work as an Agreed action only when the notes show an explicit commitment or acceptance. Do not convert suggestions into commitments. Do not infer missing owners, dates, reasons, or outcomes.
+
+Include these columns:
+- ID
+- Classification
+- Register entry
+- Evidence reference
+- Evidence excerpt
+
+Use the source statement IDs in Evidence reference. Keep each Evidence excerpt short but sufficient to justify the classification. If one passage contains two different items, split them into separate rows.
+
+Verified course plan date: 2026-10-23

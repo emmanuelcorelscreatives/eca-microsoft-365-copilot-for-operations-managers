@@ -1,0 +1,24 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 22: Extract Decisions, Actions and Open Questions
+Resource: Weekly Operations Meeting Notes
+Purpose: Sanitized, statement-numbered meeting evidence for the classification exercise.
+
+Weekly Operations Meeting Notes
+Meeting: Weekly Dispatch Pilot Review
+Date: 20 October 2026
+Status: Sanitized training notes
+
+M01 | 09:04 | Priya: For the pilot, we'll use the Central warehouse only and measure late dispatches against the 4:00 p.m. cutoff.
+M02 | 09:05 | Daniel: Agreed.
+M03 | 09:07 | Priya: I will send the revised exception list to the shift leads by Thursday afternoon.
+M04 | 09:09 | Morgan: We could add a weekend tab to the dashboard if the pilot expands.
+M05 | 09:10 | Priya: That's worth considering, but let's not add it to this week's release.
+M06 | 09:12 | Daniel: Do we know whether carrier delays after collection belong in our dispatch performance measure?
+M07 | 09:13 | Priya: I don't have the policy answer. We need clarification before changing the measure.
+M08 | 09:15 | Morgan: The North warehouse is also struggling.
+M09 | 09:16 | Priya: Keep North out of the pilot for now.
+M10 | 09:17 | Daniel: Agreed.
+M11 | 09:18 | Priya: Please ask Finance to confirm the overtime cost code.
+M12 | 09:19 | Morgan: I can do that.
+M13 | 09:20 | Priya: Great.
+
+Verified course plan date: 2026-10-23

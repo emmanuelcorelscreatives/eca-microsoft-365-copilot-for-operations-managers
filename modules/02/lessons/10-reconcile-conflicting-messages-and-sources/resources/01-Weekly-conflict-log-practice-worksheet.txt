@@ -1,0 +1,28 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 10: Reconcile Conflicting Messages and Sources
+Resource: Weekly conflict log practice worksheet
+Purpose: Reusable five-column log and complete fictional practice entries. Microsoft documents the relevant Copilot source-review, Word version-history, Outlook conversation, and Excel filtering actions. ([support.microsoft.com](https://support.microsoft.com/en-us/microsoft-365-copilot/control-review-sources-copilot-chat?utm_source=openai))
+
+FICTIONAL PRACTICE CASE — week of October 12, 2026
+
+Source inventory
+1. Outlook email: Mara; October 8, 2026; subject: Weekly handoff cutoff. Statement: For the week of October 12, intake closes Thursday at 15:00.
+2. SharePoint file: Weekly Handoff Procedure.docx; earlier version. Statement: For the week of October 12, intake closes Thursday at 15:00.
+3. Same file, version 2; October 9, 2026. Statements: For the week of October 12, intake closes Friday at 15:00. Planned vendor collection: Friday, October 16.
+4. Outlook email: Mara; October 9, 2026; subject: Weekly handoff approval. Statement: I approve version 2 of Weekly Handoff Procedure for the week of October 12. Use the Friday 15:00 intake cutoff.
+5. Outlook email: Imani; October 12, 2026; subject: Re: Weekly handoff collection. Statement: The earliest collection we can offer is Monday, October 19.
+
+Conflict log columns
+Issue | Evidence A | Evidence B | Status and basis | Confirmation route
+
+Completed row 1
+Intake cutoff | Mara, Weekly handoff cutoff, Oct 8: Thursday 15:00 for the week of Oct 12 | Weekly Handoff Procedure.docx, version 2, Oct 9: Friday 15:00 for the same week | Resolved: Friday 15:00 for the week of Oct 12. Mara explicitly approved version 2 in Weekly handoff approval on Oct 9. | None; retain both statements and the approval reference.
+
+Completed row 2
+Vendor collection | Weekly Handoff Procedure.docx, version 2, Oct 9: planned Friday, Oct 16 | Imani, Re: Weekly handoff collection, Oct 12: earliest offered Monday, Oct 19 | Open: the planned date conflicts with vendor availability; there is no approved revised collection date in these practice sources. | Imani confirms available collection options; Mara decides whether to approve a changed plan.
+
+Blank reusable row
+[Disputed point] | [Source title, author, sent or version date, version, exact relevant claim] | [Source title, author, sent or version date, version, exact relevant claim] | [Resolved or Open; state the evidence supporting that status] | [Named person or role, specific question or decision required]
+
+Use one row per disputed point. A newer date identifies sequence, not authority. Record an approved resolution only when the approval applies to the same version, subject, and reporting period. Keep a conflicting plan open until the person with decision authority confirms the change.
+
+Verified course plan date: 2026-10-23

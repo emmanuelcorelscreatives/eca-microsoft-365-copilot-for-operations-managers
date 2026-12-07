@@ -1,0 +1,7 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 7: Draft a Procedure from Approved Notes
+Resource: Bounded Word drafting request
+Purpose: Reusable exercise prompt for a Word draft grounded in the selected notes. Word’s reference-file and Generate workflow is documented by Microsoft. ([support.microsoft.com](https://support.microsoft.com/en-us/word/copilot/start-from-exist?utm_source=openai))
+
+Draft a concise operational procedure for the North Dock coordinator and shift lead. Use only North Dock dispatch handoff approved notes.docx. Include Purpose, Scope, Roles, Steps, Exceptions, and Escalation. Keep the stated order, times, exception labels, and responsibilities. Do not use an earlier procedure or add policy, approvals, customer promises, or deadlines not in the notes. If a detail needed for a step is absent, write 'To confirm' rather than inventing it. Present the result as a draft.
+
+Verified course plan date: 2026-10-23

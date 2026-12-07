@@ -1,0 +1,79 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 26: Review Confidentiality and Audience Access
+Resource: Pre-Distribution Confidentiality and Access Checklist
+Purpose: A reusable final check for sensitive content, recipients, attachments, sharing access, and classification before distributing an operations pack.
+
+PRE-DISTRIBUTION CONFIDENTIALITY AND ACCESS CHECKLIST
+
+Pack or message: ______________________________
+Reporting period: _____________________________
+Information cutoff: ___________________________
+Pack owner: __________________________________
+Required reviewer: ____________________________
+Intended audience and business purpose: _______
+Approved classification: ______________________
+
+Use one status for every check: PASS, REMOVE, RESTRICT, or CONFIRM.
+
+1. MESSAGE CONTENT
+[ ] Every detail is necessary for the intended audience and purpose.
+[ ] Employee-level information has been removed or minimized unless specifically required.
+[ ] Medical, absence, performance, or disciplinary details are not included unnecessarily.
+[ ] Customer names, contact details, addresses, account identifiers, and order-level details are included only when required.
+[ ] Supplier banking, pricing, contract, or commercial details are included only when required.
+[ ] Aggregated wording is used when individual-level detail is unnecessary.
+[ ] Sensitive details have not been copied into the subject line or email body from a source file.
+
+2. RECIPIENTS
+[ ] Every person on "To" has a defined need to receive the complete message.
+[ ] Every person on "Cc" has a defined need to receive the complete message.
+[ ] "Bcc" is empty unless its use is specifically approved.
+[ ] External recipients are expected and authorized.
+[ ] Suggested contacts and autocomplete entries have been checked individually.
+[ ] Distribution groups and shared mailboxes are no broader than the intended audience.
+[ ] Duplicate, outdated, or unintended recipients have been removed.
+
+3. ATTACHMENTS
+[ ] Every attachment is necessary for the recipient’s task.
+[ ] Each filename and reporting period are correct.
+[ ] Each file is the reviewed release version.
+[ ] Raw exports, working notes, duplicates, and obsolete versions have been removed.
+[ ] Each attachment has been opened and checked rather than approved from its filename alone.
+[ ] Comments, notes, extra worksheets, embedded objects, and other included content do not expose unnecessary information.
+[ ] The attachment classification matches its contents and intended audience.
+
+4. LINKS AND ACCESS
+[ ] Every linked file is the intended release file.
+[ ] The link is restricted to the intended recipients or an approved group.
+[ ] View access is used unless recipients need to edit.
+[ ] Existing people, groups, and sharing links have been reviewed through "Manage access".
+[ ] No unexplained organization-wide, anyone, external, or older sharing link remains active.
+[ ] The intended recipients can open the file with the required permission.
+[ ] Distribution is paused if access cannot be confirmed safely.
+
+5. EMAIL CLASSIFICATION
+[ ] The email has the classification required by organizational policy.
+[ ] The email classification is consistent with the attached and linked content.
+[ ] The classification has not been treated as a substitute for minimizing content and restricting access.
+
+6. RELEASE PAUSE
+[ ] Recipient list checked from left to right.
+[ ] Subject and reporting period checked.
+[ ] Message body checked.
+[ ] Attachments checked.
+[ ] Links and access checked.
+[ ] Classification checked.
+[ ] Required review completed.
+[ ] Message remains unsent until all required checks pass.
+
+Release status: READY / NOT READY
+Review notes: __________________________________________
+Reviewed by: ___________________________________________
+Review date: ___________________________________________
+
+Microsoft 365 behavior supporting this checklist:
+Microsoft 365 Copilot surfaces organizational data according to the signed-in user’s permissions; that access boundary does not itself authorize onward distribution. ([learn.microsoft.com](https://learn.microsoft.com/en-us/microsoft-365/copilot/microsoft-365-copilot-architecture?utm_source=openai))
+Outlook supports access management for linked OneDrive and SharePoint files and can identify when recipients lack access. ([support.microsoft.com](https://support.microsoft.com/en-gb/outlook/mail/add-pictures-or-attach-files-to-emails-in-outlook?utm_source=openai))
+OneDrive and SharePoint "Manage access" can show people, groups, and links and supports changing or removing sharing access. ([support.microsoft.com](https://support.microsoft.com/en-us/onedrive/collaborate-in-microsoft-onedrive-sharing-editing-and-managing-files?utm_source=openai))
+Outlook sensitivity labels are selected through "Sensitivity" when labels have been configured and published by the organization. ([support.microsoft.com](https://support.microsoft.com/en-us/outlook/mail/apply-sensitivity-labels-to-email-messages-in-outlook?utm_source=openai))
+
+Verified course plan date: 2026-10-23

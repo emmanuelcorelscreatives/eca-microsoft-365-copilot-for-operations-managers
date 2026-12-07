@@ -1,0 +1,50 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 23: Confirm Owners, Dates and Commitments
+Resource: Owner, Deadline, and Commitment Validation Worksheet
+Purpose: Provide a reusable practice record, Copilot instruction, action-register structure, completed example, and final validation checklist.
+
+PRACTICE MEETING
+Meeting: North Hub Weekly Operations Review — October 21, 2026
+Next scheduled review: October 28, 2026
+Permitted evidence: meeting transcript, meeting chat, and meeting calendar
+
+COPILOT INSTRUCTION
+Using only this meeting transcript and chat, review the action statements already identified. Return a table with Action, Work status, Named owner, Due date, Commitment evidence, Source reference, Confirmation needed, and Clarifier. Treat work as agreed only when the record contains an explicit commitment. Do not infer an owner or date. If a field is absent, ambiguous, or conditional, write To confirm. Keep proposed work separate from agreed work.
+
+PRACTICE TRANSCRIPT EXCERPTS
+10:15 AM — Liam Osei: I’ll contact NorthStar Logistics today and post the corrected file in the channel by Tuesday, October 27, 2026.
+
+10:21 AM — Dana Brooks: We’ll have the weekend staffing plan ready before our next review.
+
+10:27 AM — Dana Brooks: Priya, could you rewrite the dock checklist next week?
+10:28 AM — Priya Nair: I can look at the current version.
+
+10:33 AM — Jordan Patel: I’ll complete the backlog review once the returns extract arrives. I expect Wednesday, but I can’t commit until the file lands.
+
+ACTION-REGISTER TEMPLATE
+Action | Work status | Owner | Due date | Commitment evidence | Evidence reference | Confirmation needed | Clarifier
+
+COMPLETED PRACTICE ENTRIES
+1. Post corrected carrier file in the channel | Agreed action | Liam Osei | October 27, 2026 | Explicit self-commitment | Transcript, 10:15 AM | [blank] | [blank]
+
+2. Prepare weekend staffing plan | Agreed action | To confirm | Before the October 28, 2026 review | Collective commitment; individual owner not named | Transcript, 10:21 AM; meeting calendar | Confirm the individual owner | Dana Brooks — meeting chair
+
+3. Rewrite dock checklist | Proposed task | To confirm | To confirm | No accepted commitment to rewrite | Transcript, 10:27–10:28 AM | Confirm whether the rewrite is approved; if approved, name the owner and calendar due date | Dana Brooks — proposer
+
+4. Complete backlog review | Agreed action | Jordan Patel | To confirm | Agreed action; timing depends on the returns extract | Transcript, 10:33 AM | Confirm the calendar due date after the returns extract arrives | Jordan Patel — dependency update
+
+VALIDATION CHECKLIST
+[ ] The named owner explicitly accepted the work.
+[ ] A request, nomination, or mention of a person has not been treated as acceptance.
+[ ] The due date comes from an exact date or a clearly identified event in the permitted record.
+[ ] Vague or conditional timing is marked To confirm.
+[ ] Proposed work has not been converted into agreed work.
+[ ] Conditions and dependencies remain attached to the commitment.
+[ ] Every unresolved field explains what must be confirmed.
+[ ] Every unresolved field names an appropriate clarifier.
+[ ] A clarifier has not been assigned as the action owner without evidence.
+[ ] Each completed field has a usable evidence reference.
+
+TEAMS PATHWAY USED IN THE DEMONSTRATION
+For a transcribed Teams meeting, open the meeting chat, select Recap, open Copilot, and review the response’s Sources against the transcript and chat before transferring details into the action register. ([support.microsoft.com](https://support.microsoft.com/en-us/teams/copilot/catch-up-on-meetings-with-microsoft-365-copilot-in-teams?wt.mc_id=M365-MVP-5005370&utm_source=openai))
+
+Verified course plan date: 2026-10-23

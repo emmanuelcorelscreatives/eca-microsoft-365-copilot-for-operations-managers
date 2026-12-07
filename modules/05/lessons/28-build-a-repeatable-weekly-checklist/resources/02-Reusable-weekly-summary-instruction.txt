@@ -1,0 +1,9 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 28: Build a Repeatable Weekly Checklist
+Resource: Reusable weekly-summary instruction
+Purpose: Example text to store at a controlled location and reference by name and version in the checklist.
+
+Instruction name: Weekly operations summary instruction
+Instruction version: [enter approved version]
+For reporting week [enter week] through [enter cutoff and time zone], draft a concise weekly operations summary for [enter approved audience]. Use only these approved inputs and versions: [list files or links]. Apply these filters and eligible populations: [enter]. Use these units and approved target version: [enter]. Do not include information outside [enter confidentiality boundary]. Separate observed findings from possible explanations and unanswered questions. Give an available source reference for each material figure, decision, and commitment. Label missing inputs and unsupported details for confirmation; do not fill gaps with an assumed value, owner, deadline, or decision. Return [enter output format and length]. This is a draft for numerical and operational review, not a release decision.
+
+Verified course plan date: 2026-10-23

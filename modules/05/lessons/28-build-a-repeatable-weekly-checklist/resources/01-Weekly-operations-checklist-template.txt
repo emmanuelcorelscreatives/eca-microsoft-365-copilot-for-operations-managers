@@ -1,0 +1,66 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 28: Build a Repeatable Weekly Checklist
+Resource: Weekly operations checklist template
+Purpose: A copyable, uncompleted weekly control record with decision gates and fallback routes.
+
+WEEKLY OPERATIONS CHECKLIST — TEMPLATE
+Reporting week and cutoff (include time zone): [ ]
+Checklist owner: [ ]
+Operational owner: [ ]
+Numerical reviewer: [ ]
+Release decision owner: [ ]
+Approved working location: [ ]
+Status for each item: leave unchecked until complete. For a blocked item, record task, reason, resolver, recheck time, and affected outputs. Do not treat a draft as an approval.
+
+GATHER
+[ ] Record each approved input: location or link; file name; version; owner; as-of date; reporting period; access status.
+Order table: [ ]
+Targets: [ ]
+Procedure notes: [ ]
+Correspondence: [ ]
+Permitted meeting evidence and permission basis: [ ]
+[ ] Confirm the reporting cutoff separately from the date each file was received.
+Missing input — continue: independent work using available approved inputs. Pause: affected figures, findings, charts, or commitments. Resolver: source owner or operational owner. Recheck: [ ].
+
+PREPARE
+[ ] Confirm the order table’s row meaning, headers, dates, units, eligible rows, missing values, and target version; record issues: [ ].
+[ ] Record saved instruction name, exact location, version, approved sources, audience, period, confidentiality boundary, required references, gap labels, and output format: [ ].
+[ ] Confirm which inputs the instruction may use and where working drafts will be stored: [ ].
+
+DRAFT
+[ ] Weekly summary — draft location and version: [ ].
+[ ] Slide narrative — draft location and version: [ ].
+[ ] Action register — draft location and version: [ ].
+[ ] Follow-up email — draft location and version: [ ].
+Unavailable Copilot feature — continue manually in approved Word or Excel files using the same approved inputs and saved instruction. Pause only the task that cannot be completed manually; do not waive source or review checks. Record feature, workaround, owner, and affected output: [ ].
+
+VERIFY
+[ ] For each reported figure, record worksheet, cell or range, filters, formula, unit, denominator, eligible population, and source version: [ ].
+[ ] Recalculate control totals from eligible rows; record calculation and difference from draft: [ ].
+[ ] Check target version, variance measure, equivalent periods, and equivalent populations: [ ].
+Unverifiable formula — continue independent checks. Pause the affected figure and every dependent narrative or chart until independently calculated or resolved by the numerical reviewer. Record resolver and recheck: [ ].
+Numerical reviewer name: [ ]; review date: [ ]; findings and corrections: [ ]; conditions: [ ].
+
+RECONCILE
+[ ] Compare cutoff, figures, units, decision wording, action owners, and dates across the summary, slides, action register, and email: [ ].
+[ ] Log each correction: output and location [ ]; approved source or calculation [ ]; correction [ ]; checked by [ ].
+Ambiguous meeting evidence — ask the meeting chair or operational owner to confirm. Continue unrelated work; leave the disputed decision, owner, date, or commitment pending. Record exact statement and reference [ ]; question [ ]; resolver [ ]; recheck [ ].
+
+APPROVE AND RELEASE
+Operational owner name: [ ]; review date: [ ]; procedure, decision, owner, and date findings: [ ]; conditions: [ ].
+[ ] Confirm the numerical reviewer’s conditions have been resolved or explicitly addressed: [ ].
+[ ] Confirm the operational owner’s conditions have been resolved or explicitly addressed: [ ].
+[ ] Check recipients, permitted audience, sensitive details, file access, attachments, and links against the intended distribution: [ ].
+Release decision owner: [ ]; decision — Release / Release with approved limitations / Hold: [ ]; reason: [ ]; approved exclusions or limitations: [ ]; decision date: [ ].
+[ ] If release is authorized, record released outputs and exact versions, recipients or distribution location, release time, and releaser: [ ].
+Gate: hold distribution while a material figure, commitment, approval, or access check remains unresolved. A limited release requires clearly identified exclusions and operational-owner approval.
+
+ARCHIVE
+[ ] Store the approved outputs and exact distributed versions in the approved location: [ ].
+[ ] Store the source-version list, saved instruction version, control calculations, correction log, reviewer decisions, unresolved-item record, and release record: [ ].
+
+IMPROVE
+[ ] Record one obstacle from this run: [ ].
+[ ] Assign an owner for a process change: [ ].
+[ ] State one observable next-week test and when it will be checked: [ ].
+
+Verified course plan date: 2026-10-23

@@ -1,0 +1,13 @@
+Microsoft 365 Copilot for Operations Managers — Lesson 19: Build a Presentation from the Reviewed Brief
+Resource: Copilot Five-Slide Outline Prompt
+Purpose: Supplies a reusable PowerPoint Copilot prompt that limits the proposed structure to reviewed material.
+
+Attach or reference the approved presentation brief, then use this prompt:
+
+Propose a five-slide weekly operations briefing for the Operations Leadership Team using only the referenced file. Use this order: headline performance; KPI comparison; exceptions and regional patterns; confirmed actions; decisions or support needed. Use one decision-focused title and no more than three supporting points per slide. Do not add facts, causes, actions, owners, dates, or commitments. Mark unconfirmed meeting-derived actions as [Pending meeting evidence review]. Return an outline only; do not create slides yet.
+
+Structure-check prompt:
+
+Review this five-slide outline against the referenced brief. Identify any slide topic that is unsupported by the file and any major reviewed topic that the outline omits. Do not introduce new content or rewrite the figures.
+
+Verified course plan date: 2026-10-23
