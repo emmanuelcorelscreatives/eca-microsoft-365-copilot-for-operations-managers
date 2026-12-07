@@ -17,3 +17,10 @@ You can find and correct discrepancies that appear only when outputs are compare
 ## Next lesson
 
 Next, check whether the intended audience may receive every part of the pack.
+
+## Offline location-level exercise
+
+[Pack Check CSV template, initial discrepancies, and two worked versions](practice/README.md)
+split slide body, chart label and speaker notes into reviewable locations and
+keep the same-cutoff v1→v2 revision separate from other lesson packets. The
+checker verifies literal synthetic fields, not native Office artifacts.

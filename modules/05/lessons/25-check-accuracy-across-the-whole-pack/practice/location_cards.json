@@ -1,0 +1,90 @@
+{
+  "scope": "New synthetic location cards, not recovered native artifacts. Presence map is authored for this exercise; not evidence that original files contain/omit each field. No real approval.",
+  "versions": {
+    "v1": {
+      "Reporting period": "October 5–11, 2026",
+      "Information cutoff": "October 12, 2026, 09:00 ET",
+      "Completed orders and unit": "184 completed orders",
+      "Target and unit": "200 target orders",
+      "Variance and unit": "-16 orders against target",
+      "Decision and its status": "Continue manual dispatch review through October 14",
+      "Action and its status": "Maya Chen to confirm carrier pickup window",
+      "Action owner": "Maya Chen",
+      "Action due date": "October 14, 2026",
+      "Other repeated commitments": "Not stated"
+    },
+    "v2": {
+      "Reporting period": "October 5–11, 2026",
+      "Information cutoff": "October 12, 2026, 09:00 ET",
+      "Completed orders and unit": "186 completed orders",
+      "Target and unit": "200 target orders",
+      "Variance and unit": "-14 orders against target",
+      "Decision and its status": "Continue manual dispatch review through October 14",
+      "Action and its status": "Maya Chen to confirm carrier pickup window",
+      "Action owner": "Maya Chen",
+      "Action due date": "October 14, 2026",
+      "Other repeated commitments": "Not stated"
+    }
+  },
+  "revision": "v2 supersedes v1 at SAME period/cutoff; AR-07 and D-04 unchanged",
+  "presence": {
+    "Summary": [
+      "Reporting period",
+      "Information cutoff",
+      "Completed orders and unit",
+      "Target and unit",
+      "Variance and unit",
+      "Decision and its status",
+      "Action and its status",
+      "Action owner",
+      "Action due date"
+    ],
+    "Slide body": [
+      "Reporting period",
+      "Information cutoff",
+      "Completed orders and unit",
+      "Target and unit",
+      "Variance and unit",
+      "Decision and its status",
+      "Action and its status",
+      "Action owner",
+      "Action due date"
+    ],
+    "Chart label": [
+      "Completed orders and unit",
+      "Target and unit",
+      "Variance and unit"
+    ],
+    "Speaker notes": [
+      "Reporting period",
+      "Information cutoff",
+      "Completed orders and unit",
+      "Target and unit",
+      "Variance and unit",
+      "Decision and its status",
+      "Action and its status",
+      "Action owner",
+      "Action due date"
+    ],
+    "Action list": [
+      "Reporting period",
+      "Information cutoff",
+      "Decision and its status",
+      "Action and its status",
+      "Action owner",
+      "Action due date"
+    ],
+    "Email draft": [
+      "Reporting period",
+      "Information cutoff",
+      "Completed orders and unit",
+      "Target and unit",
+      "Variance and unit",
+      "Decision and its status",
+      "Action and its status",
+      "Action owner",
+      "Action due date",
+      "Other repeated commitments"
+    ]
+  }
+}
