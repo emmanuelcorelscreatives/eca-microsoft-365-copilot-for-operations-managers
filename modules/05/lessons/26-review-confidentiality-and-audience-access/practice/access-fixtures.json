@@ -1,0 +1,44 @@
+{
+  "scope": "Fictional L26 text snapshots only. No live addresses, account, URL, reviewer sign-off, or recipient-open evidence.",
+  "message": "Weekly Operations Pack — Week Ending 16 October 2026",
+  "audience": {
+    "Mia Chen": "Regional Operations Director",
+    "Omar Reed": "Warehouse Manager",
+    "Priya Shah": "Finance Business Partner"
+  },
+  "classification": "Confidential - Internal",
+  "register": "Weekly Action Register.xlsx",
+  "approved_group": "Regional Operations Leadership",
+  "before": {
+    "to": ["Mia Chen", "Omar Reed", "Priya Shah"],
+    "cc": ["Leo Park"],
+    "bcc": [],
+    "draft_link": "Organization can Edit",
+    "inventory_state": "Not inspected",
+    "active_grants": null,
+    "review_state": "Not recorded",
+    "draft_state": "Unsent"
+  },
+  "after": {
+    "to": ["Mia Chen", "Omar Reed", "Priya Shah"],
+    "cc": [],
+    "bcc": [],
+    "draft_link": "Recipients can View",
+    "inventory_state": "Inspected in fictional record",
+    "active_grants": [
+      {"path": "Group", "principal": "Regional Operations Leadership", "permission": "View"}
+    ],
+    "review_state": "Not recorded",
+    "draft_state": "Unsent"
+  },
+  "extensions": {
+    "residual_grant": {
+      "base": "after",
+      "add_grant": {"path": "Direct (synthetic extension)", "principal": "Leo Park", "permission": "View"}
+    },
+    "absent_reviewer": {
+      "base": "after",
+      "review_state": "Required reviewer unavailable"
+    }
+  }
+}

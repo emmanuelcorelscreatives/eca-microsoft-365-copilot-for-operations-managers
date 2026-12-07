@@ -1,0 +1,5 @@
+Scenario,Audience,Draft link,Active grants,Required review,Disposition
+before,REMOVE,RESTRICT,CONFIRM,CONFIRM,HOLD — unsent
+after,PASS,PASS,PASS,CONFIRM,Ready for required review — unsent
+residual_grant,PASS,PASS,CONFIRM,CONFIRM,HOLD — unsent
+absent_reviewer,PASS,PASS,PASS,CONFIRM,HOLD — unsent
