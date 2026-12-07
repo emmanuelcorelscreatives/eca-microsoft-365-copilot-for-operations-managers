@@ -28,3 +28,5 @@ Physical XLSX structure and formulas were read back; score/critical-gate formula
 are tested separately offline. Desktop Excel recalculation, Word/PowerPoint,
 Outlook and OneDrive access were not executed. Validate actual file opening,
 calculation and permissions in your approved environment before claiming checks.
+
+See [assessment anchors and expected cross-output checks](../../../../../practice/final-pack-inputs/assessment.md). They explain each score band, missing versus zero scores and the exact gate/screen meanings.

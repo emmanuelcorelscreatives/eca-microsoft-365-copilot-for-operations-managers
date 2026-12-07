@@ -21,3 +21,7 @@ OnTimeRate,2026-10-12 through 2026-10-18,Weekly completed orders with valid Comp
 OpenBacklog,2026-10-19 00:00,Orders with StatusAtCutoff Open,2,orders,at most
 
 Verified course plan date: 2026-10-23
+
+Setup clarification: split the comma-separated blocks into columns (Orders A1:D10 and Targets A1:F4, including headers) before creating the named tables. On Orders, use genuine date values in CompletedDate and PromisedDate, leaving missing values empty; verify October 12 and October 18 inclusive. On Targets, keep Period as a label and enter 0.85 as numeric 85%, not the text "0.85" or 85. Retain the source cutoff and do not reuse lesson13 rows. Compare your output to the course repository’s Module 3 manual spreadsheet checks.
+
+Independent answer check (after drafting): 3 completed orders (O101–O103); 2 date-eligible (O101/O102), 1 on time (O101), 50%. Separately log O104 missing completion date and O103 missing promise. Open backlog 3 (O106–O108); overdue O106 only; O108 missing promise; O107 due on the cutoff date is not overdue. Actual minus target: −1 order, −35 percentage points, +1 order above backlog limit. These are row-derived expectations, not Copilot output.

@@ -15,7 +15,7 @@ A8 Supporting note
 A9:E9 No staffing records included.
 
 A11 Type | B11:E11 Revised wording
-A12 Observed difference | B12:E12 For October 12-18, South's on-time rate was 60% (6 of 10 eligible orders), compared with North's 90% (18 of 20).
+A12 Observed difference | B12:E12 For October 12-18, South's on-time rate was 60% (6 of 10 eligible orders), compared with North's 90% (18 of 20), a 30-percentage-point difference. The South sample is only 10 eligible orders.
 A13 Proposed explanation | B13:E13 Staffing pressure may have contributed to South's lower rate; this has not been checked against staffing records.
 A14 Unanswered question | B14:E14 Do approved staffing records for October 12-18 show a relevant shortage in South, and does it help explain the on-time difference?
 
@@ -25,3 +25,5 @@ Using only the checked regional rows and supporting note on 'Finding Review', sp
 Product references: Microsoft documents the Copilot entry point and Chat only mode in Excel. ([support.microsoft.com](https://support.microsoft.com/en-au/excel/copilot/get-started-with-copilot-in-excel)) Microsoft advises checking generated claims against their source material rather than treating Copilot's review as certification. ([support.microsoft.com](https://support.microsoft.com/en-us/microsoft-365-copilot/validate-copilot-output?trk=article-ssr-frontend-pulse_little-text-block))
 
 Verified course plan date: 2026-10-23
+
+Setup clarification: enter the counts as integers and check E2 =D2/C2 and E3 =D3/C3 (percentage format); the printed percentages above are expected results, not separate inputs. Keep the supplied counts and supporting note unchanged. The rates and the small sample describe these fictional rows; neither proves staffing pressure, statistical significance, or an enduring regional gap.

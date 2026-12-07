@@ -17,7 +17,7 @@ Sheet name: WeeklyOrders. Create an Excel table named Orders from A1:F11. Enter 
 Use G for labels and H for values. H2: 10/12/2026 (week start). H3: 10/18/2026 (cutoff). In F2, enter this table-column formula and fill through F11:
 =IF(AND([@Status]="Completed",[@OrderDate]>=$H$2,[@OrderDate]<$H$3+1,ISNUMBER([@DueDate]),ISNUMBER([@CompletedDate])),--([@CompletedDate]<=[@DueDate]),"")
 
-G4 Completed in week; H4 =COUNTIFS(Orders[Status],"Completed",Orders[OrderDate],">="&$H$2,Orders[OrderDate],"<"&$H$3+1) → 6.
+G4 Completed status in the intake week (OrderDate); H4 =COUNTIFS(Orders[Status],"Completed",Orders[OrderDate],">="&$H$2,Orders[OrderDate],"<"&$H$3+1) → 6.
 G5 Eligible completed; H5 =COUNT(Orders[OnTimeEligible]) → 4.
 G6 On-time completed; H6 =SUM(Orders[OnTimeEligible]) → 3.
 G7 On-time rate; H7 =IFERROR(H6/H5,"") → 75% when formatted as a percentage.
@@ -31,3 +31,5 @@ G14 Scratch rate; H14 =H6/H13 → 50% when formatted as a percentage. The scratc
 Row check for F2:F11: 1, 0, 1, blank, blank, blank, blank, blank, blank, 1. Check actual date values and empty cells before using these formulas with imported data. Excel table references identify named columns and adjust with table rows; COUNTIFS applies multiple criteria to corresponding ranges. ([support.microsoft.com](https://support.microsoft.com/en-us/excel/using-structured-references-with-excel-tables?utm_source=openai))
 
 Verified course plan date: 2026-10-23
+
+Population and cutoff clarification: the worksheet takes Status as supplied for the stated October 18 snapshot. H4 filters OrderDate (not CompletedDate); H9:H11 cover all Open rows in that snapshot. H10 uses strictly before October 18: ID 1009 is due on the cutoff date, not overdue. The overdue IDs are 1007 and 1008, unlike lesson14 with its October 19 cutoff. Keep ID 1004 (missing CompletedDate) and 1005 (missing DueDate) in H4 but out of H5/H6; do not infer whether either was on time.

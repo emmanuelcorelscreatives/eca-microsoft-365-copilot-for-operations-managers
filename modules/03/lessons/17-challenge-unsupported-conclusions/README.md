@@ -17,3 +17,7 @@ You can report what the data shows without presenting a hypothesis as a finding.
 ## Next lesson
 
 Next, combine verified KPIs and supported findings in a checked summary.
+
+## Independent row checks
+
+See [manual spreadsheet packets, expected results and M3 input-quality exercise](../../../../practice/manual-spreadsheets/README.md). Run the standard-library checks from the repository root; they do not establish Excel/Copilot execution or source approval.

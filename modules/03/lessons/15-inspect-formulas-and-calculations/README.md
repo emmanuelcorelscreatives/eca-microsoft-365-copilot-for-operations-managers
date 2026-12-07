@@ -18,3 +18,7 @@ You have tested the figures against the workbook rather than trusting the genera
 ## Next lesson
 
 Next, compare equivalent periods and label changes correctly.
+
+## Independent row checks
+
+See [manual spreadsheet packets, expected results and M3 input-quality exercise](../../../../practice/manual-spreadsheets/README.md). Run the standard-library checks from the repository root; they do not establish Excel/Copilot execution or source approval.

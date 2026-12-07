@@ -18,3 +18,7 @@ Your comparisons distinguish percentage points from relative change and explain 
 ## Next lesson
 
 Next, challenge attractive explanations that the data cannot establish.
+
+## Independent row checks
+
+See [manual spreadsheet packets, expected results and M3 input-quality exercise](../../../../practice/manual-spreadsheets/README.md). Run the standard-library checks from the repository root; they do not establish Excel/Copilot execution or source approval.

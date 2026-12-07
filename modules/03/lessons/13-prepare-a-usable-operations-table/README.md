@@ -17,3 +17,7 @@ You know what one row represents and which data issues need attention.
 ## Next lesson
 
 Next, ask analytical questions with explicit filters and populations.
+
+## Independent row checks
+
+See [manual spreadsheet packets, expected results and M3 input-quality exercise](../../../../practice/manual-spreadsheets/README.md). Run the standard-library checks from the repository root; they do not establish Excel/Copilot execution or source approval.

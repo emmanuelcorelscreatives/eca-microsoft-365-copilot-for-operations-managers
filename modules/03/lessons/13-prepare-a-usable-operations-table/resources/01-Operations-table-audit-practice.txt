@@ -31,3 +31,5 @@ ORD-103	4	CompletedDate; ReportingCutoff	2026-10-19; 2026-10-18	Was this row upd
 Coverage note: ORD-106 has ReceivedDate 2026-10-05, before the practice reporting week of 2026-10-12 through 2026-10-18. Confirm the export’s intended coverage and the eventual report population before treating this as an exception or excluding the row. ORD-108 has a PromisedDate after the week; retain and review it under the same population definition.
 
 Verified course plan date: 2026-10-23
+
+Setup clarification: paste the column header as row 1, not the sheet-title line. Preformat the date fields on Orders (C:E and G, not Status in F) as Text for the raw audit, so the invalid date and genuine blanks are preserved instead of being auto-normalized. Keep the raw sheet; use a separate typed working copy only after source-owner reconciliation. Expect nine rows/eight distinct IDs, not eight approved orders or a KPI.

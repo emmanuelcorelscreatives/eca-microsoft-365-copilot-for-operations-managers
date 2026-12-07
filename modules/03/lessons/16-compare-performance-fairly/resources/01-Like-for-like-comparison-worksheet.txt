@@ -22,3 +22,5 @@ Expected results from these entered values: 90%, 93%, 50%; 3 percentage points; 
 Excel percentage-change formatting and division-by-zero behavior: ([support.microsoft.com](https://support.microsoft.com/en-us/excel/calculate-percentages-in-excel-for-mac?utm_source=openai))
 
 Verified course plan date: 2026-10-23
+
+Setup and zero-denominator exercise: enter D:E as nonnegative whole-number counts, with on-time no greater than eligible. The displayed formulas above are for the exact populated sample. On a copy, set D2 and E2 to 0: F2 and the Standard comparison are undefined, not 0%. Restore D2 to 100 and keep E2 at 0: the prior rate is genuinely 0%, the Standard difference is +93 percentage points, and relative change remains undefined. Use the guarded companion formulas in the course repository if you want the worksheet to display those states instead of division errors.

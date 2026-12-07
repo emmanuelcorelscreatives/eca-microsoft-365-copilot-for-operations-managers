@@ -20,3 +20,7 @@ You have a checked numerical foundation and a qualified weekly narrative.
 ## Next lesson
 
 Next, shape those reviewed findings into a management presentation.
+
+## Independent row checks
+
+See [manual spreadsheet packets, expected results and M3 input-quality exercise](../../../../practice/manual-spreadsheets/README.md). Run the standard-library checks from the repository root; they do not establish Excel/Copilot execution or source approval.

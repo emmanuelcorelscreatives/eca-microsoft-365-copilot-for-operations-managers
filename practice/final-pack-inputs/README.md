@@ -16,3 +16,7 @@ Use [S1](S1-kpis.csv), [S2](S2-targets.csv), [S3](S3-decision-and-actions.md) an
 The saved94.2% aggregate has no supplied order-level numerator/denominator or metric-method specification. It can support a labelled arithmetic comparison to the96.0% target in this drill, not an independent on-time KPI validation. Do not derive late-order counts as1,248×5.8%; shipped volume and rate eligibility have not been proven identical. The22scan-delay and15allocation-hold entries are exception-case counts without IDs; their overlap, deduplication and relationship to the rate population are unknown. Their sum37 is only a sum of category counts, not a verified distinct-order exception total.
 
 The packet is **not release-ready** as an operational report. Q-01 and the proposed task remain unresolved. A course score cannot override missing material metric evidence, invented commitments or disclosure safeguards. Keep the final pack unpublished and email unsent.
+
+## Evidence-led assessment
+
+Use the [source/prompt/output contract and scoring anchors](assessment.md) to assess your own four outputs. Area scores, gate decisions and operational release are separate; never copy worked-example checks as your own.

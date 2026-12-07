@@ -18,3 +18,7 @@ Your questions define who counts, when and in which units.
 ## Next lesson
 
 Next, inspect the formulas and independently test selected results.
+
+## Independent row checks
+
+See [manual spreadsheet packets, expected results and M3 input-quality exercise](../../../../practice/manual-spreadsheets/README.md). Run the standard-library checks from the repository root; they do not establish Excel/Copilot execution or source approval.
