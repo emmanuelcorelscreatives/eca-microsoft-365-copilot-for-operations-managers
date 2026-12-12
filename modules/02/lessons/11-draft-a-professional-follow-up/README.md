@@ -17,3 +17,5 @@ Your follow-up communicates what is known and asks clearly about what remains op
 ## Next lesson
 
 Next, submit the procedure excerpt and correspondence summary as narrative inputs.
+
+[Independent North Hub source card and worked unsent follow-up](practice/README.md) supports the manual practice route.

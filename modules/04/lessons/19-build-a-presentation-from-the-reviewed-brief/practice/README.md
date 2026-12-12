@@ -1,0 +1,10 @@
+# Recreate the decision outline locally
+
+The saved lesson calls its source `Reviewed_Weekly_Brief.docx`; the course supplies [the brief as text](../resources/01-Reviewed-Weekly-Brief-Demo-Source.txt), not a native DOCX. Create a local copy of the exercise brief in Word if needed, preserving the complete KPI and regional tables, cutoff, confirmed actions, decision request and unconfirmed item. Do not reference an unrelated brief just because its date or 94.2% matches. No account, uploads or generated outline are required for the manual path.
+
+1. Draft five titles and up to three support points per title, using the [saved instruction](../resources/02-Copilot-Five-Slide-Outline-Prompt.txt) as a local specification. Preserve the sequence headline → comparisons → exceptions → confirmed response → decision request.
+2. Make a source map with columns **Slide | Audience question | Source location**. Identify views of the brief, not new fact sources. Use `[Pending meeting evidence review]` only as a placeholder, not an action or owner.
+3. If local PowerPoint is available, use **View → Outline View** to enter titles at the top level and their points indented beneath. If unavailable, use ordinary title/body placeholders or a text outline; mark native save/open unchecked. Save the native working copy as `Weekly_Operations_Briefing_Outline.pptx` only if actually created. The exercise does not require a final designed deck.
+4. Compare against the [five-slide solution and source map](../resources/03-Decision-Focused-Five-Slide-Plan.txt) and [acceptance check](../resources/04-Slide-Structure-Acceptance-Check.txt). The reviewed case records 93 of 144 late dispatches in East/West, not their cause. The $4,000 cap and Oct 26–30 West pilot are **requested**, not approved; procurement support is conditional. Try promoting either the huddle or the pilot on a copy, then locate the source phrase that rejects the promotion.
+
+The source brief's cutoff is October 19 at noon, with no explicit zone; do not add one. Creating an outline does not confirm a cause, enact a commitment, or approve release.

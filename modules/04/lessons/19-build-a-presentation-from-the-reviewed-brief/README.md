@@ -20,3 +20,5 @@ You have a decision-focused slide plan grounded in reviewed inputs.
 ## Next lesson
 
 Next, check the numbers, charts and speaker notes on the slides.
+
+[Manual source-file and presentation outline setup](practice/README.md) works without Copilot.

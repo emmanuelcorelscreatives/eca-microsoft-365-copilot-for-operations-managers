@@ -18,3 +18,5 @@ Your presentation checks extend beyond visible text to charts and notes.
 ## Next lesson
 
 Next, establish which meeting evidence you may use.
+
+[Editable-chart setup and percentage-unit checks](practice/README.md) provide a manual route for the saved example.

@@ -20,3 +20,7 @@ The packet is **not release-ready** as an operational report. Q-01 and the propo
 ## Evidence-led assessment
 
 Use the [source/prompt/output contract and scoring anchors](assessment.md) to assess your own four outputs. Area scores, gate decisions and operational release are separate; never copy worked-example checks as your own.
+
+## Manual four-output assembly
+
+Use the [blank manual workspace](learner-template.md), then compare to the [separate full summary, five-slide and unsent follow-up solution](manual-four-output-solution.md). These text substitutes preserve source limitations; native Office artifact creation and checks remain learner work.
